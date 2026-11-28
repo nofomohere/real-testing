@@ -1,104 +1,3 @@
-2026-11-28 02:41 | price USDZAR: no fresh source (stale/offline)
-2026-11-28 02:41 | price EURNOK: no fresh source (stale/offline)
-2026-11-28 02:41 | price USDNOK: no fresh source (stale/offline)
-2026-11-28 02:41 | price US30: no fresh source (stale/offline)
-2026-11-28 02:41 | price NAS100: no fresh source (stale/offline)
-2026-11-28 02:41 | price SPX500: no fresh source (stale/offline)
-2026-11-28 02:41 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=2 new=0 closed=0
-2026-11-28 02:41 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 03:35 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
-2026-11-28 03:35 | tg getMe error: HTTP Error 401: Unauthorized
-2026-11-28 03:37 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
-2026-11-28 03:38 | price USDJPY: no fresh source (stale/offline)
-2026-11-28 03:38 | price NZDUSD: no fresh source (stale/offline)
-2026-11-28 03:38 | price GBPJPY: no fresh source (stale/offline)
-2026-11-28 03:38 | price AUDCAD: no fresh source (stale/offline)
-2026-11-28 03:38 | price XAUUSD: no fresh source (stale/offline)
-2026-11-28 03:38 | price GBPAUD: no fresh source (stale/offline)
-2026-11-28 03:38 | price GBPCAD: no fresh source (stale/offline)
-2026-11-28 03:38 | price EURTRY: no fresh source (stale/offline)
-2026-11-28 03:38 | price USDTRY: no fresh source (stale/offline)
-2026-11-28 03:38 | price USDZAR: no fresh source (stale/offline)
-2026-11-28 03:38 | price EURNOK: no fresh source (stale/offline)
-2026-11-28 03:38 | price USDNOK: no fresh source (stale/offline)
-2026-11-28 03:38 | price US30: no fresh source (stale/offline)
-2026-11-28 03:38 | price NAS100: no fresh source (stale/offline)
-2026-11-28 03:38 | price SPX500: no fresh source (stale/offline)
-2026-11-28 03:38 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=2 new=0 closed=0
-2026-11-28 03:38 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 04:39 | tg getMe error: HTTP Error 401: Unauthorized
-2026-11-28 04:42 | price NZDUSD: no fresh source (stale/offline)
-2026-11-28 04:42 | price GBPJPY: no fresh source (stale/offline)
-2026-11-28 04:42 | price AUDCAD: no fresh source (stale/offline)
-2026-11-28 04:42 | price XAUUSD: no fresh source (stale/offline)
-2026-11-28 04:42 | price GBPAUD: no fresh source (stale/offline)
-2026-11-28 04:42 | price GBPCAD: no fresh source (stale/offline)
-2026-11-28 04:42 | price EURTRY: no fresh source (stale/offline)
-2026-11-28 04:42 | price USDTRY: no fresh source (stale/offline)
-2026-11-28 04:42 | price USDZAR: no fresh source (stale/offline)
-2026-11-28 04:42 | price EURNOK: no fresh source (stale/offline)
-2026-11-28 04:42 | price USDNOK: no fresh source (stale/offline)
-2026-11-28 04:42 | price US30: no fresh source (stale/offline)
-2026-11-28 04:42 | price NAS100: no fresh source (stale/offline)
-2026-11-28 04:42 | price SPX500: no fresh source (stale/offline)
-2026-11-28 04:42 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 04:42 | CLOSE BTCUSD-Buy-1795830300000-meanrev reason=time pnl=-30.1bps
-2026-11-28 04:42 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 04:42 | CLOSE ETHUSD-Buy-1795830300000-meanrev reason=time pnl=-25.2bps
-2026-11-28 04:42 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=2 new=0 closed=2
-2026-11-28 04:42 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 05:38 | tg getMe error: HTTP Error 401: Unauthorized
-2026-11-28 05:41 | price NZDUSD: no fresh source (stale/offline)
-2026-11-28 05:41 | price GBPJPY: no fresh source (stale/offline)
-2026-11-28 05:41 | price AUDCAD: no fresh source (stale/offline)
-2026-11-28 05:41 | price XAUUSD: no fresh source (stale/offline)
-2026-11-28 05:41 | price GBPAUD: no fresh source (stale/offline)
-2026-11-28 05:41 | price GBPCAD: no fresh source (stale/offline)
-2026-11-28 05:41 | price EURTRY: no fresh source (stale/offline)
-2026-11-28 05:41 | price USDTRY: no fresh source (stale/offline)
-2026-11-28 05:41 | price USDZAR: no fresh source (stale/offline)
-2026-11-28 05:41 | price EURNOK: no fresh source (stale/offline)
-2026-11-28 05:41 | price USDNOK: no fresh source (stale/offline)
-2026-11-28 05:41 | price US30: no fresh source (stale/offline)
-2026-11-28 05:41 | price NAS100: no fresh source (stale/offline)
-2026-11-28 05:41 | price SPX500: no fresh source (stale/offline)
-2026-11-28 05:41 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=0 new=0 closed=0
-2026-11-28 05:41 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 06:38 | tg getMe error: HTTP Error 401: Unauthorized
-2026-11-28 06:41 | price NZDUSD: no fresh source (stale/offline)
-2026-11-28 06:41 | price GBPJPY: no fresh source (stale/offline)
-2026-11-28 06:41 | price AUDCAD: no fresh source (stale/offline)
-2026-11-28 06:41 | price XAUUSD: no fresh source (stale/offline)
-2026-11-28 06:41 | price GBPAUD: no fresh source (stale/offline)
-2026-11-28 06:41 | price GBPCAD: no fresh source (stale/offline)
-2026-11-28 06:41 | price EURTRY: no fresh source (stale/offline)
-2026-11-28 06:41 | price USDTRY: no fresh source (stale/offline)
-2026-11-28 06:41 | price USDZAR: no fresh source (stale/offline)
-2026-11-28 06:41 | price EURNOK: no fresh source (stale/offline)
-2026-11-28 06:41 | price USDNOK: no fresh source (stale/offline)
-2026-11-28 06:41 | price US30: no fresh source (stale/offline)
-2026-11-28 06:41 | price NAS100: no fresh source (stale/offline)
-2026-11-28 06:41 | price SPX500: no fresh source (stale/offline)
-2026-11-28 06:41 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 06:41 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=0 new=0 closed=0
-2026-11-28 06:41 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-11-28 07:55 | tg getMe error: HTTP Error 401: Unauthorized
-2026-11-28 07:58 | price NZDUSD: no fresh source (stale/offline)
-2026-11-28 07:58 | price GBPJPY: no fresh source (stale/offline)
-2026-11-28 07:58 | price AUDCAD: no fresh source (stale/offline)
-2026-11-28 07:58 | price XAUUSD: no fresh source (stale/offline)
-2026-11-28 07:58 | price GBPAUD: no fresh source (stale/offline)
-2026-11-28 07:58 | price GBPCAD: no fresh source (stale/offline)
-2026-11-28 07:58 | price EURTRY: no fresh source (stale/offline)
-2026-11-28 07:58 | price USDTRY: no fresh source (stale/offline)
-2026-11-28 07:58 | price USDZAR: no fresh source (stale/offline)
-2026-11-28 07:58 | price EURNOK: no fresh source (stale/offline)
-2026-11-28 07:58 | price USDNOK: no fresh source (stale/offline)
-2026-11-28 07:58 | price US30: no fresh source (stale/offline)
-2026-11-28 07:58 | price NAS100: no fresh source (stale/offline)
-2026-11-28 07:58 | price SPX500: no fresh source (stale/offline)
-2026-11-28 07:58 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=0 new=0 closed=0
-2026-11-28 07:58 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-11-28 08:44 | tg getMe error: HTTP Error 401: Unauthorized
 2026-11-28 08:47 | price NZDUSD: no fresh source (stale/offline)
 2026-11-28 08:47 | price GBPJPY: no fresh source (stale/offline)
@@ -392,3 +291,25 @@
 2026-11-28 21:02 | price SPX500: no fresh source (stale/offline)
 2026-11-28 21:02 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=1 new=0 closed=0
 2026-11-28 21:02 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-11-28 21:44 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-11-28 21:44 | tg getMe error: HTTP Error 401: Unauthorized
+2026-11-28 21:46 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-11-28 21:47 | price USDJPY: no fresh source (stale/offline)
+2026-11-28 21:47 | price NZDUSD: no fresh source (stale/offline)
+2026-11-28 21:47 | price GBPJPY: no fresh source (stale/offline)
+2026-11-28 21:47 | price AUDCAD: no fresh source (stale/offline)
+2026-11-28 21:47 | price XAUUSD: no fresh source (stale/offline)
+2026-11-28 21:47 | price GBPAUD: no fresh source (stale/offline)
+2026-11-28 21:47 | price GBPCAD: no fresh source (stale/offline)
+2026-11-28 21:47 | price EURTRY: no fresh source (stale/offline)
+2026-11-28 21:47 | price USDTRY: no fresh source (stale/offline)
+2026-11-28 21:47 | price USDZAR: no fresh source (stale/offline)
+2026-11-28 21:47 | price EURNOK: no fresh source (stale/offline)
+2026-11-28 21:47 | price USDNOK: no fresh source (stale/offline)
+2026-11-28 21:47 | price US30: no fresh source (stale/offline)
+2026-11-28 21:47 | price NAS100: no fresh source (stale/offline)
+2026-11-28 21:47 | price SPX500: no fresh source (stale/offline)
+2026-11-28 21:47 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-11-28 21:47 | CLOSE BTCUSD-Buy-1795893300000-meanrev reason=time pnl=-2.5bps
+2026-11-28 21:47 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=1 new=0 closed=1
+2026-11-28 21:47 | tg sendMessage error: HTTP Error 401: Unauthorized

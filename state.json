@@ -1,19 +1,7 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {
-  "BTCUSD-Buy-1795893300000-meanrev": {
-   "pair": "BTCUSD",
-   "fade_dir": "Buy",
-   "source": "meanrev",
-   "open_t": 1795893300000,
-   "entry_px": 59248.7,
-   "exit_t": 1795900500000,
-   "tp_bps": 25.0,
-   "sl_bps": 50.0,
-   "cost_bps": 4.5
-  }
- },
+ "active": {},
  "mfb_last": {
   "EURUSD|Sell": 1795825154170,
   "EURCAD|Sell": 1795830238307,
@@ -50,7 +38,7 @@
   "USDCAD": 1795393131307
  },
  "last_close": {
-  "BTCUSD": 59463.7,
+  "BTCUSD": 59201.5,
   "EURUSD": 1.09693,
   "EURCAD": 1.5623,
   "EURGBP": 0.83574,
@@ -65,7 +53,7 @@
   "USDCHF": 0.83144
  },
  "cooldown": {
-  "meanrev|BTCUSD": 1795890596000,
+  "meanrev|BTCUSD": 1795905956908,
   "sentiment|EURUSD": 1795771036636,
   "sentiment_follow|EURUSD": 1795771036636,
   "sentiment|EURCAD": 1795771036636,
@@ -395,5 +383,5 @@
   "meanrev|ETHUSD|Buy|1647.17": true,
   "meanrev|BTCUSD|Buy|59248.7": true
  },
- "price_last": 1795899668131
+ "price_last": 1795902356908
 }
