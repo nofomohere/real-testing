@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-11-28T16:41:02.463454+00:00
+Updated: 2026-11-28T17:31:26.722417+00:00
 
-- Trades: **464** | Avg: **-13.1 bps** | Win: **42%** | Cum: **-6067.1 bps**
-- Money sim ($10.0 @ 50x): **-303.356 USD** | Liquidations: **31** | Open: **2**
+- Trades: **466** | Avg: **-12.9 bps** | Win: **43%** | Cum: **-6026.1 bps**
+- Money sim ($10.0 @ 50x): **-301.306 USD** | Liquidations: **31** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 209 | 50% | -2.0 | -415.7 | -20.783 | 4 |
+| meanrev | 211 | 50% | -1.8 | -374.7 | -18.733 | 4 |
 | sentiment | 92 | 47% | -9.5 | -873.2 | -43.659 | 6 |
 | sentiment_follow | 92 | 30% | -17.4 | -1603.3 | -80.168 | 7 |
 | scalp | 50 | 42% | -31.0 | -1547.9 | -77.396 | 7 |
@@ -19,8 +19,6 @@ Updated: 2026-11-28T16:41:02.463454+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| GBPUSD-Sell-1795696200000-sentiment | GBPUSD | Sell | sentiment | 2026-11-26T12:30 | +0.2 | +0.0089 |
-| GBPUSD-Buy-1795696200000-sentiment_follow | GBPUSD | Buy | sentiment_follow | 2026-11-26T12:30 | -3.2 | -0.1589 |
 | AUDJPY-Sell-1795722300000-meanrev | AUDJPY | Sell | meanrev | 2026-11-26T19:45 | -2.5 | -0.1250 |
 | AUDJPY-Sell-1795711500000-sentiment | AUDJPY | Sell | sentiment | 2026-11-26T16:45 | -2.5 | -0.1250 |
 | AUDJPY-Buy-1795711500000-sentiment_follow | AUDJPY | Buy | sentiment_follow | 2026-11-26T16:45 | -2.5 | -0.1250 |
@@ -49,3 +47,5 @@ Updated: 2026-11-28T16:41:02.463454+00:00
 | AUDJPY-Buy-1795800600000-sentiment_follow | AUDJPY | Buy | sentiment_follow | 2026-11-27T17:30 | -2.5 | -0.1250 |
 | BTCUSD-Buy-1795830300000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T01:45 | -30.1 | -1.5049 |
 | ETHUSD-Buy-1795830300000-meanrev | ETHUSD | Buy | meanrev | 2026-11-28T01:45 | -25.2 | -1.2624 |
+| BTCUSD-Buy-1795878000000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T15:00 | +20.5 | +1.0250 |
+| ETHUSD-Buy-1795878000000-meanrev | ETHUSD | Buy | meanrev | 2026-11-28T15:00 | +20.5 | +1.0250 |
