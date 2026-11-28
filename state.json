@@ -1,13 +1,36 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {},
+ "active": {
+  "BTCUSD-Buy-1795878000000-meanrev": {
+   "pair": "BTCUSD",
+   "fade_dir": "Buy",
+   "source": "meanrev",
+   "open_t": 1795878000000,
+   "entry_px": 59299.2,
+   "exit_t": 1795885200000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 4.5
+  },
+  "ETHUSD-Buy-1795878000000-meanrev": {
+   "pair": "ETHUSD",
+   "fade_dir": "Buy",
+   "source": "meanrev",
+   "open_t": 1795878000000,
+   "entry_px": 1647.17,
+   "exit_t": 1795885200000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 4.5
+  }
+ },
  "mfb_last": {
   "EURUSD|Sell": 1795825154170,
   "EURCAD|Sell": 1795830238307,
   "EURGBP|Sell": 1795825154170,
   "NZDUSD|Sell": 1795830238307,
-  "GBPAUD|Buy": 1795787500942,
+  "GBPAUD|Buy": 1795878596811,
   "ETHUSD|Sell": 1794789699036,
   "USDCAD|Buy": 1795619456635,
   "GBPCAD|Buy": 1794255323064,
@@ -17,7 +40,7 @@
   "AUDJPY|Sell": 1795801434938,
   "BTCUSD|Sell": 1794851904673,
   "AUDCAD|Sell": 1795675656192,
-  "GBPUSD|Sell": 1795787500942,
+  "GBPUSD|Sell": 1795878596811,
   "GBPCAD|Sell": 1795619456635
  },
  "chat_id": 1192863557,
@@ -378,7 +401,9 @@
   "meanrev|BTCUSD|Buy|59755.7": true,
   "scalp|USDJPY|Sell|160.231": true,
   "meanrev|BTCUSD|Buy|60119.7": true,
-  "meanrev|ETHUSD|Buy|1667.61": true
+  "meanrev|ETHUSD|Buy|1667.61": true,
+  "meanrev|BTCUSD|Buy|59299.2": true,
+  "meanrev|ETHUSD|Buy|1647.17": true
  },
- "price_last": 1795875599827
+ "price_last": 1795878596811
 }
