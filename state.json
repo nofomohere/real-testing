@@ -3,9 +3,9 @@
  "clusters_seen": {},
  "active": {},
  "mfb_last": {
-  "EURUSD|Sell": 1795825154170,
+  "EURUSD|Sell": 1795914263572,
   "EURCAD|Sell": 1795830238307,
-  "EURGBP|Sell": 1795825154170,
+  "EURGBP|Sell": 1795914263572,
   "NZDUSD|Sell": 1795830238307,
   "GBPAUD|Buy": 1795878596811,
   "ETHUSD|Sell": 1794789699036,
@@ -24,7 +24,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1795896787059,
+ "status_last": 1795914263572,
  "last_summary": "20261129",
  "last_update_id": 0,
  "scalp_last": {
@@ -383,5 +383,5 @@
   "meanrev|ETHUSD|Buy|1647.17": true,
   "meanrev|BTCUSD|Buy|59248.7": true
  },
- "price_last": 1795910460722
+ "price_last": 1795914263572
 }
