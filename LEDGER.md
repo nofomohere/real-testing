@@ -1,9 +1,9 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-11-29T09:22:29.901000+00:00
+Updated: 2026-11-29T18:02:23.265750+00:00
 
-- Trades: **467** | Avg: **-12.9 bps** | Win: **43%** | Cum: **-6028.6 bps**
-- Money sim ($10.0 @ 50x): **-301.429 USD** | Liquidations: **31** | Open: **2**
+- Trades: **469** | Avg: **-13.3 bps** | Win: **42%** | Cum: **-6253.1 bps**
+- Money sim ($10.0 @ 50x): **-312.654 USD** | Liquidations: **32** | Open: **0**
 
 ## Results per strategy
 
@@ -13,14 +13,12 @@ Updated: 2026-11-29T09:22:29.901000+00:00
 | sentiment | 92 | 47% | -9.5 | -873.2 | -43.659 | 6 |
 | sentiment_follow | 92 | 30% | -17.4 | -1603.3 | -80.168 | 7 |
 | scalp | 50 | 42% | -31.0 | -1547.9 | -77.396 | 7 |
-| breakout | 21 | 5% | -77.5 | -1627.0 | -81.350 | 7 |
+| breakout | 23 | 4% | -80.5 | -1851.5 | -92.575 | 8 |
 
 ## Recent trades
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| AUDJPY-Sell-1795711500000-sentiment | AUDJPY | Sell | sentiment | 2026-11-26T16:45 | -2.5 | -0.1250 |
-| AUDJPY-Buy-1795711500000-sentiment_follow | AUDJPY | Buy | sentiment_follow | 2026-11-26T16:45 | -2.5 | -0.1250 |
 | EURUSD-Sell-1795735800000-sentiment | EURUSD | Sell | sentiment | 2026-11-26T23:30 | -3.9 | -0.1935 |
 | EURUSD-Buy-1795735800000-sentiment_follow | EURUSD | Buy | sentiment_follow | 2026-11-26T23:30 | +0.9 | +0.0435 |
 | EURGBP-Sell-1795735800000-sentiment | EURGBP | Sell | sentiment | 2026-11-26T23:30 | +8.3 | +0.4136 |
@@ -49,3 +47,5 @@ Updated: 2026-11-29T09:22:29.901000+00:00
 | BTCUSD-Buy-1795878000000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T15:00 | +20.5 | +1.0250 |
 | ETHUSD-Buy-1795878000000-meanrev | ETHUSD | Buy | meanrev | 2026-11-28T15:00 | +20.5 | +1.0250 |
 | BTCUSD-Buy-1795893300000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T19:15 | -2.5 | -0.1229 |
+| BTCUSD-Sell-1795940100000-breakout | BTCUSD | Sell | breakout | 2026-11-29T08:15 | -24.5 | -1.2250 |
+| ETHUSD-Sell-1795940100000-breakout | ETHUSD | Sell | breakout | 2026-11-29T08:15 | -200.0 | -10.0000 |
