@@ -1,7 +1,30 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {},
+ "active": {
+  "BTCUSD-Sell-1795996800000-meanrev": {
+   "pair": "BTCUSD",
+   "fade_dir": "Sell",
+   "source": "meanrev",
+   "open_t": 1795996800000,
+   "entry_px": 59939.0,
+   "exit_t": 1796004000000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 4.5
+  },
+  "ETHUSD-Sell-1795996800000-meanrev": {
+   "pair": "ETHUSD",
+   "fade_dir": "Sell",
+   "source": "meanrev",
+   "open_t": 1795996800000,
+   "entry_px": 1653.76,
+   "exit_t": 1796004000000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 4.5
+  }
+ },
  "mfb_last": {
   "EURUSD|Sell": 1795914263572,
   "EURCAD|Sell": 1795918618482,
@@ -24,8 +47,8 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1795975284011,
- "last_summary": "20261129",
+ "status_last": 1795996748080,
+ "last_summary": "20261130",
  "last_update_id": 0,
  "scalp_last": {
   "BTCUSD": 1795619456635,
@@ -383,7 +406,9 @@
   "meanrev|ETHUSD|Buy|1647.17": true,
   "meanrev|BTCUSD|Buy|59248.7": true,
   "breakout|BTCUSD|Sell|58728.6": true,
-  "breakout|ETHUSD|Sell|1625.65": true
+  "breakout|ETHUSD|Sell|1625.65": true,
+  "meanrev|BTCUSD|Sell|59939.0": true,
+  "meanrev|ETHUSD|Sell|1653.76": true
  },
- "price_last": 1795975284011
+ "price_last": 1795996748080
 }
