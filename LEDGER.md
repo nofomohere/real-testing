@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-11-30T00:00:08.072503+00:00
+Updated: 2026-11-30T07:09:32.375898+00:00
 
-- Trades: **469** | Avg: **-13.3 bps** | Win: **42%** | Cum: **-6253.1 bps**
-- Money sim ($10.0 @ 50x): **-312.654 USD** | Liquidations: **32** | Open: **2**
+- Trades: **471** | Avg: **-13.3 bps** | Win: **42%** | Cum: **-6287.1 bps**
+- Money sim ($10.0 @ 50x): **-314.354 USD** | Liquidations: **32** | Open: **1**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 212 | 50% | -1.8 | -377.1 | -18.856 | 4 |
+| meanrev | 214 | 50% | -1.9 | -411.1 | -20.556 | 4 |
 | sentiment | 92 | 47% | -9.5 | -873.2 | -43.659 | 6 |
 | sentiment_follow | 92 | 30% | -17.4 | -1603.3 | -80.168 | 7 |
 | scalp | 50 | 42% | -31.0 | -1547.9 | -77.396 | 7 |
@@ -19,8 +19,6 @@ Updated: 2026-11-30T00:00:08.072503+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| EURUSD-Sell-1795735800000-sentiment | EURUSD | Sell | sentiment | 2026-11-26T23:30 | -3.9 | -0.1935 |
-| EURUSD-Buy-1795735800000-sentiment_follow | EURUSD | Buy | sentiment_follow | 2026-11-26T23:30 | +0.9 | +0.0435 |
 | EURGBP-Sell-1795735800000-sentiment | EURGBP | Sell | sentiment | 2026-11-26T23:30 | +8.3 | +0.4136 |
 | EURGBP-Buy-1795735800000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-11-26T23:30 | -12.3 | -0.6136 |
 | EURCAD-Sell-1795738500000-sentiment | EURCAD | Sell | sentiment | 2026-11-27T00:15 | +9.2 | +0.4573 |
@@ -49,3 +47,5 @@ Updated: 2026-11-30T00:00:08.072503+00:00
 | BTCUSD-Buy-1795893300000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T19:15 | -2.5 | -0.1229 |
 | BTCUSD-Sell-1795940100000-breakout | BTCUSD | Sell | breakout | 2026-11-29T08:15 | -24.5 | -1.2250 |
 | ETHUSD-Sell-1795940100000-breakout | ETHUSD | Sell | breakout | 2026-11-29T08:15 | -200.0 | -10.0000 |
+| BTCUSD-Sell-1795996800000-meanrev | BTCUSD | Sell | meanrev | 2026-11-30T00:00 | +20.5 | +1.0250 |
+| ETHUSD-Sell-1795996800000-meanrev | ETHUSD | Sell | meanrev | 2026-11-30T00:00 | -54.5 | -2.7250 |
