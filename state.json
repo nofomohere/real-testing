@@ -1,19 +1,7 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {
-  "USDJPY-Sell-1796022000000-meanrev": {
-   "pair": "USDJPY",
-   "fade_dir": "Sell",
-   "source": "meanrev",
-   "open_t": 1796022000000,
-   "entry_px": 161.161,
-   "exit_t": 1796029200000,
-   "tp_bps": 25.0,
-   "sl_bps": 50.0,
-   "cost_bps": 1.5
-  }
- },
+ "active": {},
  "mfb_last": {
   "EURUSD|Sell": 1795914263572,
   "EURCAD|Sell": 1795918618482,
@@ -36,7 +24,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1796022505025,
+ "status_last": 1796069563749,
  "last_summary": "20261130",
  "last_update_id": 0,
  "scalp_last": {
@@ -400,5 +388,5 @@
   "meanrev|ETHUSD|Sell|1653.76": true,
   "meanrev|USDJPY|Sell|161.161": true
  },
- "price_last": 1796022505025
+ "price_last": 1796069563749
 }
