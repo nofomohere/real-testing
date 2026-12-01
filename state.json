@@ -24,7 +24,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1796069563749,
+ "status_last": 1796117157169,
  "last_summary": "20261130",
  "last_update_id": 0,
  "scalp_last": {
@@ -388,5 +388,5 @@
   "meanrev|ETHUSD|Sell|1653.76": true,
   "meanrev|USDJPY|Sell|161.161": true
  },
- "price_last": 1796069563749
+ "price_last": 1796117157169
 }
