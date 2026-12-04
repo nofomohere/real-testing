@@ -357,3 +357,35 @@
 2026-12-04 15:48 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-04 15:48 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=1 new=1 closed=0
 2026-12-04 15:48 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:46 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-04 22:46 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-04 22:48 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:48 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-04 22:49 | price USDJPY: no fresh source (stale/offline)
+2026-12-04 22:49 | price NZDUSD: no fresh source (stale/offline)
+2026-12-04 22:49 | price GBPJPY: no fresh source (stale/offline)
+2026-12-04 22:49 | price AUDCAD: no fresh source (stale/offline)
+2026-12-04 22:49 | price XAUUSD: no fresh source (stale/offline)
+2026-12-04 22:49 | price GBPAUD: no fresh source (stale/offline)
+2026-12-04 22:49 | price GBPCAD: no fresh source (stale/offline)
+2026-12-04 22:49 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:49 | OPEN EURCAD-Buy-1796424300000-breakout Buy @ 1.5436
+2026-12-04 22:49 | price EURTRY: no fresh source (stale/offline)
+2026-12-04 22:49 | price USDTRY: no fresh source (stale/offline)
+2026-12-04 22:49 | price USDZAR: no fresh source (stale/offline)
+2026-12-04 22:49 | price EURNOK: no fresh source (stale/offline)
+2026-12-04 22:49 | price USDNOK: no fresh source (stale/offline)
+2026-12-04 22:49 | price US30: no fresh source (stale/offline)
+2026-12-04 22:49 | price NAS100: no fresh source (stale/offline)
+2026-12-04 22:49 | price SPX500: no fresh source (stale/offline)
+2026-12-04 22:49 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:49 | OPEN BTCUSD-Sell-1796424300000-breakout Sell @ 45000.0
+2026-12-04 22:49 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:49 | OPEN ETHUSD-Sell-1796424300000-breakout Sell @ 1372.1
+2026-12-04 22:49 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:49 | OPEN EURAUD-Sell-1796424300000-scalp Sell @ 1.6428
+2026-12-04 22:49 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:49 | CLOSE EURAUD-Sell-1796399100000-meanrev reason=time pnl=-3.0bps
+2026-12-04 22:49 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-04 22:49 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=6 new=4 closed=1
+2026-12-04 22:49 | tg sendMessage error: HTTP Error 401: Unauthorized
