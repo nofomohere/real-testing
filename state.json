@@ -1,7 +1,19 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {},
+ "active": {
+  "EURAUD-Sell-1796399100000-meanrev": {
+   "pair": "EURAUD",
+   "fade_dir": "Sell",
+   "source": "meanrev",
+   "open_t": 1796399100000,
+   "entry_px": 1.65958,
+   "exit_t": 1796406300000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 3.0
+  }
+ },
  "mfb_last": {
   "EURUSD|Sell": 1795914263572,
   "EURCAD|Sell": 1795918618482,
@@ -24,7 +36,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1796367588574,
+ "status_last": 1796399280541,
  "last_summary": "20261130",
  "last_update_id": 0,
  "scalp_last": {
@@ -388,7 +400,8 @@
   "meanrev|ETHUSD|Sell|1653.76": true,
   "meanrev|USDJPY|Sell|161.161": true,
   "meanrev|EURCAD|Sell|1.552": true,
-  "meanrev|ETHUSD|Buy|1661.18": true
+  "meanrev|ETHUSD|Buy|1661.18": true,
+  "meanrev|EURAUD|Sell|1.65958": true
  },
- "price_last": 1796367588574
+ "price_last": 1796399280541
 }
