@@ -1,29 +1,24 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-04T22:49:17.049872+00:00
+Updated: 2026-12-05T03:56:20.664665+00:00
 
-- Trades: **475** | Avg: **-13.1 bps** | Win: **43%** | Cum: **-6226.8 bps**
-- Money sim ($10.0 @ 50x): **-311.340 USD** | Liquidations: **32** | Open: **5**
+- Trades: **480** | Avg: **-13.9 bps** | Win: **42%** | Cum: **-6654.8 bps**
+- Money sim ($10.0 @ 50x): **-332.740 USD** | Liquidations: **34** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 218 | 50% | -1.6 | -350.8 | -17.542 | 4 |
+| meanrev | 219 | 50% | -1.5 | -327.8 | -16.392 | 4 |
 | sentiment | 92 | 47% | -9.5 | -873.2 | -43.659 | 6 |
 | sentiment_follow | 92 | 30% | -17.4 | -1603.3 | -80.168 | 7 |
-| scalp | 50 | 42% | -31.0 | -1547.9 | -77.396 | 7 |
-| breakout | 23 | 4% | -80.5 | -1851.5 | -92.575 | 8 |
+| scalp | 51 | 41% | -30.9 | -1575.9 | -78.796 | 7 |
+| breakout | 26 | 4% | -87.5 | -2274.5 | -113.725 | 10 |
 
 ## Recent trades
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| AUDUSD-Sell-1795771800000-meanrev | AUDUSD | Sell | meanrev | 2026-11-27T09:30 | +5.8 | +0.2918 |
-| ETHUSD-Sell-1795771800000-meanrev | ETHUSD | Sell | meanrev | 2026-11-27T09:30 | +20.5 | +1.0250 |
-| AUDUSD-Sell-1795758300000-sentiment | AUDUSD | Sell | sentiment | 2026-11-27T05:45 | +36.5 | +1.8240 |
-| AUDUSD-Buy-1795758300000-sentiment_follow | AUDUSD | Buy | sentiment_follow | 2026-11-27T05:45 | -39.5 | -1.9740 |
-| USDJPY-Sell-1795775400000-meanrev | USDJPY | Sell | meanrev | 2026-11-27T10:30 | +5.3 | +0.2645 |
 | BTCUSD-Sell-1795775400000-meanrev | BTCUSD | Sell | meanrev | 2026-11-27T10:30 | +20.5 | +1.0250 |
 | ETHUSD-Sell-1795787100000-meanrev | ETHUSD | Sell | meanrev | 2026-11-27T13:45 | +20.5 | +1.0250 |
 | ETHUSD-Sell-1795794300000-scalp | ETHUSD | Sell | scalp | 2026-11-27T15:45 | +5.5 | +0.2750 |
@@ -49,3 +44,8 @@ Updated: 2026-12-04T22:49:17.049872+00:00
 | EURCAD-Sell-1796194800000-meanrev | EURCAD | Sell | meanrev | 2026-12-02T07:00 | -3.0 | -0.1500 |
 | ETHUSD-Buy-1796194800000-meanrev | ETHUSD | Buy | meanrev | 2026-12-02T07:00 | +20.5 | +1.0250 |
 | EURAUD-Sell-1796399100000-meanrev | EURAUD | Sell | meanrev | 2026-12-04T15:45 | -3.0 | -0.1500 |
+| EURCAD-Buy-1796424300000-breakout | EURCAD | Buy | breakout | 2026-12-04T22:45 | -23.0 | -1.1500 |
+| BTCUSD-Sell-1796424300000-breakout | BTCUSD | Sell | breakout | 2026-12-04T22:45 | -200.0 | -10.0000 |
+| ETHUSD-Sell-1796424300000-breakout | ETHUSD | Sell | breakout | 2026-12-04T22:45 | -200.0 | -10.0000 |
+| EURJPY-Sell-1796424300000-meanrev | EURJPY | Sell | meanrev | 2026-12-04T22:45 | +23.0 | +1.1500 |
+| EURAUD-Sell-1796424300000-scalp | EURAUD | Sell | scalp | 2026-12-04T22:45 | -28.0 | -1.4000 |
