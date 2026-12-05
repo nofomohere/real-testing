@@ -1,7 +1,19 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {},
+ "active": {
+  "ETHUSD-Sell-1796474700000-breakout": {
+   "pair": "ETHUSD",
+   "fade_dir": "Sell",
+   "source": "breakout",
+   "open_t": 1796474700000,
+   "entry_px": 1305.95,
+   "exit_t": 1796489100000,
+   "tp_bps": 40.0,
+   "sl_bps": 20.0,
+   "cost_bps": 4.5
+  }
+ },
  "mfb_last": {
   "EURUSD|Sell": 1795914263572,
   "EURCAD|Sell": 1795918618482,
@@ -24,7 +36,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1796442912727,
+ "status_last": 1796475131241,
  "last_summary": "20261130",
  "last_update_id": 0,
  "scalp_last": {
@@ -395,7 +407,8 @@
   "breakout|EURCAD|Buy|1.5436": true,
   "breakout|BTCUSD|Sell|45000.0": true,
   "breakout|ETHUSD|Sell|1372.1": true,
-  "scalp|EURAUD|Sell|1.6428": true
+  "scalp|EURAUD|Sell|1.6428": true,
+  "breakout|ETHUSD|Sell|1305.95": true
  },
- "price_last": 1796442912727
+ "price_last": 1796475131241
 }
