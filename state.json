@@ -1,19 +1,7 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {
-  "EURJPY-Buy-1796760000000-meanrev": {
-   "pair": "EURJPY",
-   "fade_dir": "Buy",
-   "source": "meanrev",
-   "open_t": 1796760000000,
-   "entry_px": 170.541,
-   "exit_t": 1796767200000,
-   "tp_bps": 25.0,
-   "sl_bps": 50.0,
-   "cost_bps": 2.0
-  }
- },
+ "active": {},
  "mfb_last": {
   "EURUSD|Sell": 1795914263572,
   "EURCAD|Sell": 1795918618482,
@@ -36,7 +24,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1796760090035,
+ "status_last": 1796791372241,
  "last_summary": "20261207",
  "last_update_id": 0,
  "scalp_last": {
@@ -76,7 +64,7 @@
   "meanrev|ETHUSD": 1796763690035,
   "scalp|BTCUSD": 1795627221469,
   "scalp|ETHUSD": 1795801795147,
-  "meanrev|EURJPY": 1796720181753,
+  "meanrev|EURJPY": 1796794972241,
   "meanrev|AUDUSD": 1795786114000,
   "scalp|USDJPY": 1795825616990,
   "sentiment|ETHUSD": 1794826765920,
@@ -269,5 +257,5 @@
   "meanrev|ETHUSD|Buy|1439.96": true,
   "meanrev|EURJPY|Buy|170.541": true
  },
- "price_last": 1796760090035
+ "price_last": 1796791372241
 }
