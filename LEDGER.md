@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-09T18:32:20.943283+00:00
+Updated: 2026-12-10T07:54:44.937904+00:00
 
-- Trades: **491** | Avg: **-14.1 bps** | Win: **42%** | Cum: **-6898.8 bps**
-- Money sim ($10.0 @ 50x): **-344.941 USD** | Liquidations: **35** | Open: **3**
+- Trades: **494** | Avg: **-13.9 bps** | Win: **43%** | Cum: **-6857.8 bps**
+- Money sim ($10.0 @ 50x): **-342.891 USD** | Liquidations: **35** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 229 | 50% | -1.6 | -371.9 | -18.593 | 4 |
+| meanrev | 232 | 50% | -1.4 | -330.9 | -16.543 | 4 |
 | sentiment | 92 | 47% | -9.5 | -873.2 | -43.659 | 6 |
 | sentiment_follow | 92 | 30% | -17.4 | -1603.3 | -80.168 | 7 |
 | scalp | 51 | 41% | -30.9 | -1575.9 | -78.796 | 7 |
@@ -19,9 +19,6 @@ Updated: 2026-12-09T18:32:20.943283+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| AUDJPY-Buy-1795800600000-sentiment_follow | AUDJPY | Buy | sentiment_follow | 2026-11-27T17:30 | -2.5 | -0.1250 |
-| BTCUSD-Buy-1795830300000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T01:45 | -30.1 | -1.5049 |
-| ETHUSD-Buy-1795830300000-meanrev | ETHUSD | Buy | meanrev | 2026-11-28T01:45 | -25.2 | -1.2624 |
 | BTCUSD-Buy-1795878000000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T15:00 | +20.5 | +1.0250 |
 | ETHUSD-Buy-1795878000000-meanrev | ETHUSD | Buy | meanrev | 2026-11-28T15:00 | +20.5 | +1.0250 |
 | BTCUSD-Buy-1795893300000-meanrev | BTCUSD | Buy | meanrev | 2026-11-28T19:15 | -2.5 | -0.1229 |
@@ -49,3 +46,6 @@ Updated: 2026-12-09T18:32:20.943283+00:00
 | AUDJPY-Buy-1796683500000-meanrev | AUDJPY | Buy | meanrev | 2026-12-07T22:45 | -52.5 | -2.6250 |
 | ETHUSD-Buy-1796715900000-meanrev | ETHUSD | Buy | meanrev | 2026-12-08T07:45 | +20.5 | +1.0250 |
 | EURJPY-Buy-1796760000000-meanrev | EURJPY | Buy | meanrev | 2026-12-08T20:00 | -2.0 | -0.1000 |
+| EURJPY-Sell-1796841000000-meanrev | EURJPY | Sell | meanrev | 2026-12-09T18:30 | -2.0 | -0.1000 |
+| AUDJPY-Sell-1796841000000-meanrev | AUDJPY | Sell | meanrev | 2026-12-09T18:30 | +22.5 | +1.1250 |
+| ETHUSD-Sell-1796841000000-meanrev | ETHUSD | Sell | meanrev | 2026-12-09T18:30 | +20.5 | +1.0250 |
