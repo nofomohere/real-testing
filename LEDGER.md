@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-12T08:02:28.305988+00:00
+Updated: 2026-12-12T23:59:39.673187+00:00
 
-- Trades: **501** | Avg: **-13.7 bps** | Win: **43%** | Cum: **-6878.7 bps**
-- Money sim ($10.0 @ 50x): **-343.934 USD** | Liquidations: **35** | Open: **2**
+- Trades: **503** | Avg: **-13.9 bps** | Win: **42%** | Cum: **-6987.7 bps**
+- Money sim ($10.0 @ 50x): **-349.384 USD** | Liquidations: **35** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 236 | 50% | -1.4 | -340.7 | -17.037 | 4 |
+| meanrev | 238 | 50% | -1.9 | -449.7 | -22.487 | 4 |
 | sentiment | 92 | 47% | -9.5 | -873.2 | -43.659 | 6 |
 | sentiment_follow | 92 | 30% | -17.4 | -1603.3 | -80.168 | 7 |
 | scalp | 53 | 43% | -29.5 | -1564.9 | -78.246 | 7 |
@@ -19,8 +19,6 @@ Updated: 2026-12-12T08:02:28.305988+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| USDJPY-Sell-1796022000000-meanrev | USDJPY | Sell | meanrev | 2026-11-30T07:00 | +45.8 | +2.2891 |
-| EURCAD-Sell-1796194800000-meanrev | EURCAD | Sell | meanrev | 2026-12-02T07:00 | -3.0 | -0.1500 |
 | ETHUSD-Buy-1796194800000-meanrev | ETHUSD | Buy | meanrev | 2026-12-02T07:00 | +20.5 | +1.0250 |
 | EURAUD-Sell-1796399100000-meanrev | EURAUD | Sell | meanrev | 2026-12-04T15:45 | -3.0 | -0.1500 |
 | EURCAD-Buy-1796424300000-breakout | EURCAD | Buy | breakout | 2026-12-04T22:45 | -23.0 | -1.1500 |
@@ -49,3 +47,5 @@ Updated: 2026-12-12T08:02:28.305988+00:00
 | BTCUSD-Sell-1796949900000-scalp | BTCUSD | Sell | scalp | 2026-12-11T00:45 | +5.5 | +0.2750 |
 | ETHUSD-Sell-1796949900000-scalp | ETHUSD | Sell | scalp | 2026-12-11T00:45 | +5.5 | +0.2750 |
 | EURJPY-Sell-1797003900000-breakout | EURJPY | Sell | breakout | 2026-12-11T15:45 | -22.0 | -1.1000 |
+| BTCUSD-Sell-1797062400000-meanrev | BTCUSD | Sell | meanrev | 2026-12-12T08:00 | -54.5 | -2.7250 |
+| ETHUSD-Sell-1797062400000-meanrev | ETHUSD | Sell | meanrev | 2026-12-12T08:00 | -54.5 | -2.7250 |
