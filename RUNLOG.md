@@ -301,3 +301,31 @@
 2026-12-11 15:56 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-11 15:56 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=7 new=1 closed=6
 2026-12-11 15:56 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-12 07:59 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-12 07:59 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-12 08:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-12 08:02 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-12 08:02 | price USDJPY: no fresh source (stale/offline)
+2026-12-12 08:02 | price NZDUSD: no fresh source (stale/offline)
+2026-12-12 08:02 | price GBPJPY: no fresh source (stale/offline)
+2026-12-12 08:02 | price AUDCAD: no fresh source (stale/offline)
+2026-12-12 08:02 | price XAUUSD: no fresh source (stale/offline)
+2026-12-12 08:02 | price GBPAUD: no fresh source (stale/offline)
+2026-12-12 08:02 | price GBPCAD: no fresh source (stale/offline)
+2026-12-12 08:02 | price EURTRY: no fresh source (stale/offline)
+2026-12-12 08:02 | price USDTRY: no fresh source (stale/offline)
+2026-12-12 08:02 | price USDZAR: no fresh source (stale/offline)
+2026-12-12 08:02 | price EURNOK: no fresh source (stale/offline)
+2026-12-12 08:02 | price USDNOK: no fresh source (stale/offline)
+2026-12-12 08:02 | price US30: no fresh source (stale/offline)
+2026-12-12 08:02 | price NAS100: no fresh source (stale/offline)
+2026-12-12 08:02 | price SPX500: no fresh source (stale/offline)
+2026-12-12 08:02 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-12 08:02 | OPEN BTCUSD-Sell-1797062400000-meanrev Sell @ 47457.9
+2026-12-12 08:02 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-12 08:02 | OPEN ETHUSD-Sell-1797062400000-meanrev Sell @ 1458.58
+2026-12-12 08:02 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-12 08:02 | CLOSE EURJPY-Sell-1797003900000-breakout reason=stop pnl=-22.0bps
+2026-12-12 08:02 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-12 08:02 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=3 new=2 closed=1
+2026-12-12 08:02 | tg sendMessage error: HTTP Error 401: Unauthorized
