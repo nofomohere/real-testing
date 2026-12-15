@@ -314,3 +314,52 @@
 2026-12-14 20:07 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-14 20:07 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=0 new=0 closed=0
 2026-12-14 20:07 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 14:58 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-15 15:00 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:00 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:00 | OPEN EURUSD-Sell-1797346800000-sentiment Sell @ 1.07529
+2026-12-15 15:00 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:00 | OPEN EURUSD-Buy-1797346800000-sentiment_follow Buy @ 1.07529
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN GBPUSD-Sell-1797346800000-sentiment Sell @ 1.2832
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN GBPUSD-Buy-1797346800000-sentiment_follow Buy @ 1.2832
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN USDCAD-Buy-1797346800000-sentiment Buy @ 1.44098
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN USDCAD-Sell-1797346800000-sentiment_follow Sell @ 1.44098
+2026-12-15 15:01 | price AUDCAD: no fresh source (stale/offline)
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN AUDJPY-Sell-1797346800000-sentiment Sell @ 103.385
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN AUDJPY-Buy-1797346800000-sentiment_follow Buy @ 103.385
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN AUDUSD-Sell-1797346800000-sentiment Sell @ 0.64429
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN AUDUSD-Buy-1797346800000-sentiment_follow Buy @ 0.64429
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN EURCAD-Sell-1797346800000-sentiment Sell @ 1.54444
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN EURCAD-Buy-1797346800000-sentiment_follow Buy @ 1.54444
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN EURGBP-Sell-1797346800000-sentiment Sell @ 0.83799
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN EURGBP-Buy-1797346800000-sentiment_follow Buy @ 0.83799
+2026-12-15 15:01 | price NZDUSD: no fresh source (stale/offline)
+2026-12-15 15:01 | price GBPAUD: no fresh source (stale/offline)
+2026-12-15 15:01 | price GBPJPY: no fresh source (stale/offline)
+2026-12-15 15:01 | price XAUUSD: no fresh source (stale/offline)
+2026-12-15 15:01 | price GBPCAD: no fresh source (stale/offline)
+2026-12-15 15:01 | price EURTRY: no fresh source (stale/offline)
+2026-12-15 15:01 | price USDTRY: no fresh source (stale/offline)
+2026-12-15 15:01 | price USDZAR: no fresh source (stale/offline)
+2026-12-15 15:01 | price EURNOK: no fresh source (stale/offline)
+2026-12-15 15:01 | price USDNOK: no fresh source (stale/offline)
+2026-12-15 15:01 | price US30: no fresh source (stale/offline)
+2026-12-15 15:01 | price NAS100: no fresh source (stale/offline)
+2026-12-15 15:01 | price SPX500: no fresh source (stale/offline)
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | OPEN ETHUSD-Buy-1797346800000-meanrev Buy @ 1391.3
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-15 15:01 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=15 new=1 closed=0
+2026-12-15 15:01 | tg sendMessage error: HTTP Error 401: Unauthorized
