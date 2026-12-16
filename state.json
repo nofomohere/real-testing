@@ -1,30 +1,7 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {
-  "EURAUD-Buy-1797405300000-sentiment": {
-   "pair": "EURAUD",
-   "fade_dir": "Buy",
-   "source": "sentiment",
-   "open_t": 1797405300000,
-   "entry_px": 1.6734,
-   "exit_t": 1797434100000,
-   "tp_bps": null,
-   "sl_bps": null,
-   "cost_bps": 3.0
-  },
-  "EURAUD-Sell-1797405300000-sentiment_follow": {
-   "pair": "EURAUD",
-   "fade_dir": "Sell",
-   "source": "sentiment_follow",
-   "open_t": 1797405300000,
-   "entry_px": 1.6734,
-   "exit_t": 1797434100000,
-   "tp_bps": null,
-   "sl_bps": null,
-   "cost_bps": 3.0
-  }
- },
+ "active": {},
  "mfb_last": {
   "EURUSD|Sell": 1797346800149,
   "EURCAD|Sell": 1797346800149,
@@ -48,7 +25,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1797405705567,
+ "status_last": 1797444646546,
  "last_summary": "20261211",
  "last_update_id": 0,
  "scalp_last": {
@@ -72,7 +49,7 @@
   "AUDUSD": 0.64156,
   "USDJPY": 160.399,
   "AUDJPY": 103.385,
-  "EURAUD": 1.6518,
+  "EURAUD": 1.6734,
   "USDCAD": 1.44462,
   "GBPUSD": 1.27965,
   "USDCHF": 0.8601
@@ -125,7 +102,9 @@
   "scalp|USDCAD": 1795401763113,
   "meanrev|USDCHF": 1797008138737,
   "scalp|EURAUD": 1796446512727,
-  "meanrev|EURUSD": 1797008138737
+  "meanrev|EURUSD": 1797008138737,
+  "sentiment|EURAUD": 1797448246546,
+  "sentiment_follow|EURAUD": 1797448246546
  },
  "seen_sigs": {
   "meanrev|ETHUSD|Buy|1630.01": true,
@@ -310,5 +289,5 @@
   "sentiment|EURAUD|Buy|1.6734": true,
   "sentiment_follow|EURAUD|Sell|1.6734": true
  },
- "price_last": 1797405705567
+ "price_last": 1797444646546
 }

@@ -1,17 +1,17 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-16T07:23:12.894009+00:00
+Updated: 2026-12-16T18:12:02.876030+00:00
 
-- Trades: **518** | Avg: **-13.9 bps** | Win: **42%** | Cum: **-7214.7 bps**
-- Money sim ($10.0 @ 50x): **-360.734 USD** | Liquidations: **36** | Open: **2**
+- Trades: **520** | Avg: **-13.9 bps** | Win: **42%** | Cum: **-7220.7 bps**
+- Money sim ($10.0 @ 50x): **-361.034 USD** | Liquidations: **36** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
 | meanrev | 239 | 49% | -2.7 | -649.7 | -32.487 | 5 |
-| sentiment | 99 | 45% | -9.6 | -948.3 | -47.411 | 6 |
-| sentiment_follow | 99 | 31% | -15.7 | -1555.3 | -77.765 | 7 |
+| sentiment | 100 | 46% | -9.1 | -906.6 | -45.326 | 6 |
+| sentiment_follow | 100 | 31% | -16.0 | -1603.0 | -80.150 | 7 |
 | scalp | 53 | 43% | -29.5 | -1564.9 | -78.246 | 7 |
 | breakout | 28 | 4% | -89.2 | -2496.5 | -124.825 | 11 |
 
@@ -19,8 +19,6 @@ Updated: 2026-12-16T07:23:12.894009+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| AUDJPY-Buy-1796683500000-meanrev | AUDJPY | Buy | meanrev | 2026-12-07T22:45 | -52.5 | -2.6250 |
-| ETHUSD-Buy-1796715900000-meanrev | ETHUSD | Buy | meanrev | 2026-12-08T07:45 | +20.5 | +1.0250 |
 | EURJPY-Buy-1796760000000-meanrev | EURJPY | Buy | meanrev | 2026-12-08T20:00 | -2.0 | -0.1000 |
 | EURJPY-Sell-1796841000000-meanrev | EURJPY | Sell | meanrev | 2026-12-09T18:30 | -2.0 | -0.1000 |
 | AUDJPY-Sell-1796841000000-meanrev | AUDJPY | Sell | meanrev | 2026-12-09T18:30 | +22.5 | +1.1250 |
@@ -49,3 +47,5 @@ Updated: 2026-12-16T07:23:12.894009+00:00
 | EURGBP-Sell-1797346800000-sentiment | EURGBP | Sell | sentiment | 2026-12-15T15:00 | -1.3 | -0.0642 |
 | EURGBP-Buy-1797346800000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-12-15T15:00 | -2.7 | -0.1358 |
 | ETHUSD-Buy-1797346800000-meanrev | ETHUSD | Buy | meanrev | 2026-12-15T15:00 | -200.0 | -10.0000 |
+| EURAUD-Buy-1797405300000-sentiment | EURAUD | Buy | sentiment | 2026-12-16T07:15 | +41.7 | +2.0850 |
+| EURAUD-Sell-1797405300000-sentiment_follow | EURAUD | Sell | sentiment_follow | 2026-12-16T07:15 | -47.7 | -2.3850 |
