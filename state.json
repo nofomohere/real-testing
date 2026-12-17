@@ -2,16 +2,27 @@
  "version": 3,
  "clusters_seen": {},
  "active": {
-  "USDJPY-Buy-1797528600000-scalp": {
-   "pair": "USDJPY",
-   "fade_dir": "Buy",
-   "source": "scalp",
-   "open_t": 1797528600000,
-   "entry_px": 161.678,
-   "exit_t": 1797530400000,
-   "tp_bps": 10.0,
-   "sl_bps": 25.0,
-   "cost_bps": 1.5
+  "BTCUSD-Sell-1797543000000-meanrev": {
+   "pair": "BTCUSD",
+   "fade_dir": "Sell",
+   "source": "meanrev",
+   "open_t": 1797543000000,
+   "entry_px": 45944.5,
+   "exit_t": 1797550200000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 4.5
+  },
+  "ETHUSD-Sell-1797543000000-meanrev": {
+   "pair": "ETHUSD",
+   "fade_dir": "Sell",
+   "source": "meanrev",
+   "open_t": 1797543000000,
+   "entry_px": 1489.96,
+   "exit_t": 1797550200000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 4.5
   }
  },
  "mfb_last": {
@@ -80,7 +91,7 @@
   "scalp|ETHUSD": 1797008138737,
   "meanrev|EURJPY": 1797008138737,
   "meanrev|AUDUSD": 1795786114000,
-  "scalp|USDJPY": 1795825616990,
+  "scalp|USDJPY": 1797546768366,
   "sentiment|ETHUSD": 1794826765920,
   "sentiment_follow|ETHUSD": 1794826765920,
   "breakout|AUDJPY": 1795225478428,
@@ -321,7 +332,9 @@
   "sentiment|EURGBP|Sell|0.83589": true,
   "sentiment_follow|EURGBP|Buy|0.83589": true,
   "meanrev|BTCUSD|Sell|45091.0": true,
-  "scalp|USDJPY|Buy|161.678": true
+  "scalp|USDJPY|Buy|161.678": true,
+  "meanrev|BTCUSD|Sell|45944.5": true,
+  "meanrev|ETHUSD|Sell|1489.96": true
  },
- "price_last": 1797529255934
+ "price_last": 1797543168366
 }
