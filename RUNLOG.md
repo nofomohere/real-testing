@@ -341,3 +341,56 @@
 2026-12-17 11:58 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-17 11:58 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=17 new=0 closed=1
 2026-12-17 11:58 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:39 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-17 17:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | price NZDUSD: no fresh source (stale/offline)
+2026-12-17 17:42 | price GBPJPY: no fresh source (stale/offline)
+2026-12-17 17:42 | price AUDCAD: no fresh source (stale/offline)
+2026-12-17 17:42 | price XAUUSD: no fresh source (stale/offline)
+2026-12-17 17:42 | price GBPAUD: no fresh source (stale/offline)
+2026-12-17 17:42 | price GBPCAD: no fresh source (stale/offline)
+2026-12-17 17:42 | price EURTRY: no fresh source (stale/offline)
+2026-12-17 17:42 | price USDTRY: no fresh source (stale/offline)
+2026-12-17 17:42 | price USDZAR: no fresh source (stale/offline)
+2026-12-17 17:42 | price EURNOK: no fresh source (stale/offline)
+2026-12-17 17:42 | price USDNOK: no fresh source (stale/offline)
+2026-12-17 17:42 | price US30: no fresh source (stale/offline)
+2026-12-17 17:42 | price NAS100: no fresh source (stale/offline)
+2026-12-17 17:42 | price SPX500: no fresh source (stale/offline)
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | OPEN USDJPY-Buy-1797528600000-scalp Buy @ 161.678
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE EURUSD-Sell-1797485400000-sentiment reason=time pnl=-27.8bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE EURUSD-Buy-1797485400000-sentiment_follow reason=time pnl=+24.8bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE GBPUSD-Sell-1797485400000-sentiment reason=time pnl=+3.1bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE GBPUSD-Buy-1797485400000-sentiment_follow reason=time pnl=-6.1bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE USDJPY-Buy-1797485400000-sentiment reason=liq pnl=-200.0bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE USDJPY-Sell-1797485400000-sentiment_follow reason=time pnl=+102.9bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE USDCAD-Buy-1797485400000-sentiment reason=time pnl=-15.8bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE USDCAD-Sell-1797485400000-sentiment_follow reason=time pnl=+12.8bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE AUDJPY-Sell-1797485400000-sentiment reason=time pnl=-2.5bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE AUDJPY-Buy-1797485400000-sentiment_follow reason=time pnl=-2.5bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE AUDUSD-Sell-1797485400000-sentiment reason=time pnl=-41.0bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE AUDUSD-Buy-1797485400000-sentiment_follow reason=time pnl=+38.0bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE EURCAD-Sell-1797485400000-sentiment reason=time pnl=-102.1bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE EURCAD-Buy-1797485400000-sentiment_follow reason=time pnl=+96.1bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE EURGBP-Sell-1797485400000-sentiment reason=time pnl=-31.8bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | CLOSE EURGBP-Buy-1797485400000-sentiment_follow reason=time pnl=+27.8bps
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-17 17:42 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=17 new=1 closed=16
+2026-12-17 17:42 | tg sendMessage error: HTTP Error 401: Unauthorized
