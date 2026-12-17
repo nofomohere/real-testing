@@ -177,17 +177,6 @@
    "tp_bps": null,
    "sl_bps": null,
    "cost_bps": 2.0
-  },
-  "BTCUSD-Sell-1797485400000-meanrev": {
-   "pair": "BTCUSD",
-   "fade_dir": "Sell",
-   "source": "meanrev",
-   "open_t": 1797485400000,
-   "entry_px": 45091.0,
-   "exit_t": 1797492600000,
-   "tp_bps": 25.0,
-   "sl_bps": 50.0,
-   "cost_bps": 4.5
   }
  },
  "mfb_last": {
@@ -214,7 +203,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1797486054322,
+ "status_last": 1797508634396,
  "last_summary": "20261217",
  "last_update_id": 0,
  "scalp_last": {
@@ -229,7 +218,7 @@
   "EURAUD": 1796424478555
  },
  "last_close": {
-  "BTCUSD": 47599.9,
+  "BTCUSD": 45693.5,
   "EURUSD": 1.07428,
   "EURCAD": 1.53261,
   "EURGBP": 0.83942,
@@ -244,7 +233,7 @@
   "USDCHF": 0.8601
  },
  "cooldown": {
-  "meanrev|BTCUSD": 1797123506619,
+  "meanrev|BTCUSD": 1797512234396,
   "sentiment|EURUSD": 1797409305567,
   "sentiment_follow|EURUSD": 1797409305567,
   "sentiment|EURCAD": 1797409305567,
@@ -496,5 +485,5 @@
   "sentiment_follow|EURGBP|Buy|0.83589": true,
   "meanrev|BTCUSD|Sell|45091.0": true
  },
- "price_last": 1797486054322
+ "price_last": 1797508634396
 }
