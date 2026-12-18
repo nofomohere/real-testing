@@ -1,7 +1,19 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {},
+ "active": {
+  "AUDJPY-Sell-1797616800000-meanrev": {
+   "pair": "AUDJPY",
+   "fade_dir": "Sell",
+   "source": "meanrev",
+   "open_t": 1797616800000,
+   "entry_px": 104.487,
+   "exit_t": 1797624000000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 2.5
+  }
+ },
  "mfb_last": {
   "EURUSD|Sell": 1797486054322,
   "EURCAD|Sell": 1797486054322,
@@ -26,7 +38,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1797599292123,
+ "status_last": 1797617183502,
  "last_summary": "20261217",
  "last_update_id": 0,
  "scalp_last": {
@@ -313,7 +325,8 @@
   "meanrev|BTCUSD|Sell|45944.5": true,
   "meanrev|ETHUSD|Sell|1489.96": true,
   "meanrev|BTCUSD|Buy|44975.7": true,
-  "meanrev|ETHUSD|Buy|1432.65": true
+  "meanrev|ETHUSD|Buy|1432.65": true,
+  "meanrev|AUDJPY|Sell|104.487": true
  },
- "price_last": 1797599292123
+ "price_last": 1797617183502
 }
