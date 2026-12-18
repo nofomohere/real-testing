@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-18T18:07:22.754580+00:00
+Updated: 2026-12-18T21:56:04.355283+00:00
 
-- Trades: **543** | Avg: **-13.6 bps** | Win: **42%** | Cum: **-7396.8 bps**
-- Money sim ($10.0 @ 50x): **-369.840 USD** | Liquidations: **37** | Open: **1**
+- Trades: **544** | Avg: **-13.6 bps** | Win: **42%** | Cum: **-7399.3 bps**
+- Money sim ($10.0 @ 50x): **-369.965 USD** | Liquidations: **37** | Open: **1**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 245 | 49% | -2.9 | -700.2 | -35.012 | 5 |
+| meanrev | 246 | 49% | -2.9 | -702.7 | -35.137 | 5 |
 | sentiment | 108 | 44% | -12.3 | -1324.5 | -66.222 | 7 |
 | sentiment_follow | 108 | 34% | -12.1 | -1309.2 | -65.460 | 7 |
 | scalp | 54 | 43% | -29.0 | -1566.4 | -78.321 | 7 |
@@ -19,7 +19,6 @@ Updated: 2026-12-18T18:07:22.754580+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| EURCAD-Sell-1797346800000-sentiment | EURCAD | Sell | sentiment | 2026-12-15T15:00 | -74.6 | -3.7306 |
 | EURCAD-Buy-1797346800000-sentiment_follow | EURCAD | Buy | sentiment_follow | 2026-12-15T15:00 | +68.6 | +3.4306 |
 | EURGBP-Sell-1797346800000-sentiment | EURGBP | Sell | sentiment | 2026-12-15T15:00 | -1.3 | -0.0642 |
 | EURGBP-Buy-1797346800000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-12-15T15:00 | -2.7 | -0.1358 |
@@ -49,3 +48,4 @@ Updated: 2026-12-18T18:07:22.754580+00:00
 | ETHUSD-Sell-1797543000000-meanrev | ETHUSD | Sell | meanrev | 2026-12-17T21:30 | +20.5 | +1.0250 |
 | BTCUSD-Buy-1797574500000-meanrev | BTCUSD | Buy | meanrev | 2026-12-18T06:15 | -54.5 | -2.7250 |
 | ETHUSD-Buy-1797574500000-meanrev | ETHUSD | Buy | meanrev | 2026-12-18T06:15 | -54.5 | -2.7250 |
+| AUDJPY-Sell-1797616800000-meanrev | AUDJPY | Sell | meanrev | 2026-12-18T18:00 | -2.5 | -0.1250 |
