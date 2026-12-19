@@ -38,7 +38,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1797617183502,
+ "status_last": 1797642009889,
  "last_summary": "20261217",
  "last_update_id": 0,
  "scalp_last": {
@@ -329,5 +329,5 @@
   "meanrev|AUDJPY|Sell|104.487": true,
   "breakout|ETHUSD|Buy|1532.22": true
  },
- "price_last": 1797630886141
+ "price_last": 1797642009889
 }
