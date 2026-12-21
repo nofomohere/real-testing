@@ -3,31 +3,31 @@
  "clusters_seen": {},
  "active": {},
  "mfb_last": {
-  "EURUSD|Sell": 1797697036459,
-  "EURCAD|Sell": 1797697036459,
-  "EURGBP|Sell": 1797697036459,
-  "NZDUSD|Sell": 1797697036459,
+  "EURUSD|Sell": 1797811169367,
+  "EURCAD|Sell": 1797811169367,
+  "EURGBP|Sell": 1797811169367,
+  "NZDUSD|Sell": 1797811169367,
   "GBPAUD|Buy": 1797486054322,
   "ETHUSD|Sell": 1794789699036,
-  "USDCAD|Buy": 1797697036459,
+  "USDCAD|Buy": 1797811169367,
   "GBPCAD|Buy": 1794255323064,
   "AUDCAD|Buy": 1794271590080,
-  "AUDUSD|Sell": 1797697036459,
+  "AUDUSD|Sell": 1797811169367,
   "USDCHF|Buy": 1794580003672,
-  "AUDJPY|Sell": 1797697036459,
+  "AUDJPY|Sell": 1797811169367,
   "BTCUSD|Sell": 1794851904673,
   "AUDCAD|Sell": 1797486054322,
   "GBPUSD|Sell": 1797486054322,
   "GBPCAD|Sell": 1795619456635,
   "EURAUD|Buy": 1797405705567,
-  "USDJPY|Buy": 1797486054322
+  "USDJPY|Buy": 1797811169367
  },
  "chat_id": 1192863557,
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1797788663812,
- "last_summary": "20261217",
+ "status_last": 1797811169367,
+ "last_summary": "20261221",
  "last_update_id": 0,
  "scalp_last": {
   "BTCUSD": 1796950245597,
@@ -320,5 +320,5 @@
   "meanrev|ETHUSD|Sell|1564.4": true,
   "meanrev|BTCUSD|Buy|46541.9": true
  },
- "price_last": 1797799682954
+ "price_last": 1797811169367
 }
