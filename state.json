@@ -26,7 +26,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1797887682843,
+ "status_last": 1797907430661,
  "last_summary": "20261221",
  "last_update_id": 0,
  "scalp_last": {
@@ -322,5 +322,5 @@
   "meanrev|EURAUD|Buy|1.63977": true,
   "meanrev|USDJPY|Buy|161.101": true
  },
- "price_last": 1797887682843
+ "price_last": 1797907430661
 }
