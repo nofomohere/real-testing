@@ -2,27 +2,16 @@
  "version": 3,
  "clusters_seen": {},
  "active": {
-  "ETHUSD-Buy-1797931800000-meanrev": {
-   "pair": "ETHUSD",
+  "EURJPY-Buy-1797959700000-meanrev": {
+   "pair": "EURJPY",
    "fade_dir": "Buy",
    "source": "meanrev",
-   "open_t": 1797931800000,
-   "entry_px": 1464.21,
-   "exit_t": 1797939000000,
+   "open_t": 1797959700000,
+   "entry_px": 170.0,
+   "exit_t": 1797966900000,
    "tp_bps": 25.0,
    "sl_bps": 50.0,
-   "cost_bps": 4.5
-  },
-  "ETHUSD-Buy-1797931800000-scalp": {
-   "pair": "ETHUSD",
-   "fade_dir": "Buy",
-   "source": "scalp",
-   "open_t": 1797931800000,
-   "entry_px": 1464.21,
-   "exit_t": 1797933600000,
-   "tp_bps": 10.0,
-   "sl_bps": 25.0,
-   "cost_bps": 4.5
+   "cost_bps": 2.0
   }
  },
  "mfb_last": {
@@ -49,7 +38,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1797932260999,
+ "status_last": 1797959726715,
  "last_summary": "20261221",
  "last_update_id": 0,
  "scalp_last": {
@@ -68,7 +57,7 @@
   "EURUSD": 1.07104,
   "EURCAD": 1.56367,
   "EURGBP": 0.83861,
-  "ETHUSD": 1563.69,
+  "ETHUSD": 1466.08,
   "EURJPY": 174.393,
   "AUDUSD": 0.64393,
   "USDJPY": 161.678,
@@ -86,9 +75,9 @@
   "sentiment_follow|EURCAD": 1797532855934,
   "sentiment|EURGBP": 1797532855934,
   "sentiment_follow|EURGBP": 1797532855934,
-  "meanrev|ETHUSD": 1797684865262,
+  "meanrev|ETHUSD": 1797963326715,
   "scalp|BTCUSD": 1797008138737,
-  "scalp|ETHUSD": 1797008138737,
+  "scalp|ETHUSD": 1797963326715,
   "meanrev|EURJPY": 1797008138737,
   "meanrev|AUDUSD": 1795786114000,
   "scalp|USDJPY": 1797546768366,
@@ -345,7 +334,8 @@
   "meanrev|EURAUD|Buy|1.63977": true,
   "meanrev|USDJPY|Buy|161.101": true,
   "meanrev|ETHUSD|Buy|1464.21": true,
-  "scalp|ETHUSD|Buy|1464.21": true
+  "scalp|ETHUSD|Buy|1464.21": true,
+  "meanrev|EURJPY|Buy|170.0": true
  },
- "price_last": 1797932260999
+ "price_last": 1797959726715
 }
