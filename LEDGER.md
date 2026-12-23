@@ -1,9 +1,9 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-22T22:04:52.908425+00:00
+Updated: 2026-12-23T02:11:58.179707+00:00
 
-- Trades: **553** | Avg: **-13.5 bps** | Win: **42%** | Cum: **-7482.5 bps**
-- Money sim ($10.0 @ 50x): **-374.124 USD** | Liquidations: **38** | Open: **2**
+- Trades: **555** | Avg: **-13.9 bps** | Win: **42%** | Cum: **-7707.0 bps**
+- Money sim ($10.0 @ 50x): **-385.349 USD** | Liquidations: **39** | Open: **3**
 
 ## Results per strategy
 
@@ -13,14 +13,12 @@ Updated: 2026-12-22T22:04:52.908425+00:00
 | sentiment | 108 | 44% | -12.3 | -1324.5 | -66.222 | 7 |
 | sentiment_follow | 108 | 34% | -12.1 | -1309.2 | -65.460 | 7 |
 | scalp | 55 | 44% | -28.4 | -1560.9 | -78.046 | 7 |
-| breakout | 29 | 3% | -93.0 | -2696.5 | -134.825 | 12 |
+| breakout | 31 | 3% | -94.2 | -2921.0 | -146.050 | 13 |
 
 ## Recent trades
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| EURUSD-Buy-1797485400000-sentiment_follow | EURUSD | Buy | sentiment_follow | 2026-12-17T05:30 | +24.8 | +1.2412 |
-| GBPUSD-Sell-1797485400000-sentiment | GBPUSD | Sell | sentiment | 2026-12-17T05:30 | +3.1 | +0.1560 |
 | GBPUSD-Buy-1797485400000-sentiment_follow | GBPUSD | Buy | sentiment_follow | 2026-12-17T05:30 | -6.1 | -0.3060 |
 | USDJPY-Buy-1797485400000-sentiment | USDJPY | Buy | sentiment | 2026-12-17T05:30 | -200.0 | -10.0000 |
 | USDJPY-Sell-1797485400000-sentiment_follow | USDJPY | Sell | sentiment_follow | 2026-12-17T05:30 | +102.9 | +5.1446 |
@@ -49,3 +47,5 @@ Updated: 2026-12-22T22:04:52.908425+00:00
 | ETHUSD-Buy-1797931800000-meanrev | ETHUSD | Buy | meanrev | 2026-12-22T09:30 | +20.5 | +1.0250 |
 | ETHUSD-Buy-1797931800000-scalp | ETHUSD | Buy | scalp | 2026-12-22T09:30 | +5.5 | +0.2750 |
 | EURJPY-Buy-1797959700000-meanrev | EURJPY | Buy | meanrev | 2026-12-22T17:15 | -2.0 | -0.1000 |
+| BTCUSD-Buy-1797976800000-breakout | BTCUSD | Buy | breakout | 2026-12-22T22:00 | -24.5 | -1.2250 |
+| ETHUSD-Buy-1797976800000-breakout | ETHUSD | Buy | breakout | 2026-12-22T22:00 | -200.0 | -10.0000 |
