@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-23T02:11:58.179707+00:00
+Updated: 2026-12-23T08:48:34.995361+00:00
 
-- Trades: **555** | Avg: **-13.9 bps** | Win: **42%** | Cum: **-7707.0 bps**
-- Money sim ($10.0 @ 50x): **-385.349 USD** | Liquidations: **39** | Open: **3**
+- Trades: **558** | Avg: **-14.5 bps** | Win: **42%** | Cum: **-8109.0 bps**
+- Money sim ($10.0 @ 50x): **-405.449 USD** | Liquidations: **41** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 253 | 50% | -2.3 | -591.4 | -29.571 | 5 |
+| meanrev | 256 | 49% | -3.9 | -993.4 | -49.671 | 7 |
 | sentiment | 108 | 44% | -12.3 | -1324.5 | -66.222 | 7 |
 | sentiment_follow | 108 | 34% | -12.1 | -1309.2 | -65.460 | 7 |
 | scalp | 55 | 44% | -28.4 | -1560.9 | -78.046 | 7 |
@@ -19,9 +19,6 @@ Updated: 2026-12-23T02:11:58.179707+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| GBPUSD-Buy-1797485400000-sentiment_follow | GBPUSD | Buy | sentiment_follow | 2026-12-17T05:30 | -6.1 | -0.3060 |
-| USDJPY-Buy-1797485400000-sentiment | USDJPY | Buy | sentiment | 2026-12-17T05:30 | -200.0 | -10.0000 |
-| USDJPY-Sell-1797485400000-sentiment_follow | USDJPY | Sell | sentiment_follow | 2026-12-17T05:30 | +102.9 | +5.1446 |
 | USDCAD-Buy-1797485400000-sentiment | USDCAD | Buy | sentiment | 2026-12-17T05:30 | -15.8 | -0.7901 |
 | USDCAD-Sell-1797485400000-sentiment_follow | USDCAD | Sell | sentiment_follow | 2026-12-17T05:30 | +12.8 | +0.6401 |
 | AUDJPY-Sell-1797485400000-sentiment | AUDJPY | Sell | sentiment | 2026-12-17T05:30 | -2.5 | -0.1250 |
@@ -49,3 +46,6 @@ Updated: 2026-12-23T02:11:58.179707+00:00
 | EURJPY-Buy-1797959700000-meanrev | EURJPY | Buy | meanrev | 2026-12-22T17:15 | -2.0 | -0.1000 |
 | BTCUSD-Buy-1797976800000-breakout | BTCUSD | Buy | breakout | 2026-12-22T22:00 | -24.5 | -1.2250 |
 | ETHUSD-Buy-1797976800000-breakout | ETHUSD | Buy | breakout | 2026-12-22T22:00 | -200.0 | -10.0000 |
+| EURJPY-Buy-1797991200000-meanrev | EURJPY | Buy | meanrev | 2026-12-23T02:00 | -2.0 | -0.1000 |
+| BTCUSD-Sell-1797991200000-meanrev | BTCUSD | Sell | meanrev | 2026-12-23T02:00 | -200.0 | -10.0000 |
+| ETHUSD-Sell-1797991200000-meanrev | ETHUSD | Sell | meanrev | 2026-12-23T02:00 | -200.0 | -10.0000 |

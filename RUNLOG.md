@@ -308,3 +308,28 @@
 2026-12-23 02:11 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-23 02:11 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=5 new=2 closed=2
 2026-12-23 02:11 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-23 08:45 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-23 08:47 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-23 08:48 | price NZDUSD: no fresh source (stale/offline)
+2026-12-23 08:48 | price GBPJPY: no fresh source (stale/offline)
+2026-12-23 08:48 | price AUDCAD: no fresh source (stale/offline)
+2026-12-23 08:48 | price XAUUSD: no fresh source (stale/offline)
+2026-12-23 08:48 | price GBPAUD: no fresh source (stale/offline)
+2026-12-23 08:48 | price GBPCAD: no fresh source (stale/offline)
+2026-12-23 08:48 | price EURTRY: no fresh source (stale/offline)
+2026-12-23 08:48 | price USDTRY: no fresh source (stale/offline)
+2026-12-23 08:48 | price USDZAR: no fresh source (stale/offline)
+2026-12-23 08:48 | price EURNOK: no fresh source (stale/offline)
+2026-12-23 08:48 | price USDNOK: no fresh source (stale/offline)
+2026-12-23 08:48 | price US30: no fresh source (stale/offline)
+2026-12-23 08:48 | price NAS100: no fresh source (stale/offline)
+2026-12-23 08:48 | price SPX500: no fresh source (stale/offline)
+2026-12-23 08:48 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-23 08:48 | CLOSE EURJPY-Buy-1797991200000-meanrev reason=time pnl=-2.0bps
+2026-12-23 08:48 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-23 08:48 | CLOSE BTCUSD-Sell-1797991200000-meanrev reason=liq pnl=-200.0bps
+2026-12-23 08:48 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-23 08:48 | CLOSE ETHUSD-Sell-1797991200000-meanrev reason=liq pnl=-200.0bps
+2026-12-23 08:48 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-23 08:48 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=3 new=0 closed=3
+2026-12-23 08:48 | tg sendMessage error: HTTP Error 401: Unauthorized
