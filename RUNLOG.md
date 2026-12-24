@@ -312,3 +312,38 @@
 2026-12-24 15:12 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-24 15:12 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=3 new=3 closed=0
 2026-12-24 15:12 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:39 | FX quote check: EURUSD breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-24 20:39 | price EURUSD: no fresh source (stale/offline)
+2026-12-24 20:39 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-24 20:40 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | price GBPCAD: no fresh source (stale/offline)
+2026-12-24 20:41 | FX quote check: EURUSD breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-24 20:41 | price EURUSD: no fresh source (stale/offline)
+2026-12-24 20:41 | price NZDUSD: no fresh source (stale/offline)
+2026-12-24 20:41 | price GBPJPY: no fresh source (stale/offline)
+2026-12-24 20:41 | price AUDCAD: no fresh source (stale/offline)
+2026-12-24 20:41 | price XAUUSD: no fresh source (stale/offline)
+2026-12-24 20:41 | price GBPAUD: no fresh source (stale/offline)
+2026-12-24 20:41 | price EURTRY: no fresh source (stale/offline)
+2026-12-24 20:41 | price USDTRY: no fresh source (stale/offline)
+2026-12-24 20:41 | price USDZAR: no fresh source (stale/offline)
+2026-12-24 20:41 | price EURNOK: no fresh source (stale/offline)
+2026-12-24 20:41 | price USDNOK: no fresh source (stale/offline)
+2026-12-24 20:41 | price US30: no fresh source (stale/offline)
+2026-12-24 20:41 | price NAS100: no fresh source (stale/offline)
+2026-12-24 20:41 | price SPX500: no fresh source (stale/offline)
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | OPEN EURAUD-Sell-1798144200000-meanrev Sell @ 1.65728
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | OPEN BTCUSD-Sell-1798144200000-meanrev Sell @ 48359.6
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | OPEN ETHUSD-Sell-1798144200000-scalp Sell @ 1540.66
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | CLOSE BTCUSD-Buy-1798124400000-breakout reason=liq pnl=-200.0bps
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | CLOSE ETHUSD-Buy-1798124400000-breakout reason=liq pnl=-200.0bps
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | CLOSE USDJPY-Sell-1798124400000-scalp reason=time pnl=-1.5bps
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-24 20:41 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=6 new=3 closed=3
+2026-12-24 20:41 | tg sendMessage error: HTTP Error 401: Unauthorized

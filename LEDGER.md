@@ -1,9 +1,9 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-24T15:12:26.722230+00:00
+Updated: 2026-12-24T20:41:51.385349+00:00
 
-- Trades: **574** | Avg: **-14.1 bps** | Win: **42%** | Cum: **-8103.5 bps**
-- Money sim ($10.0 @ 50x): **-405.174 USD** | Liquidations: **41** | Open: **3**
+- Trades: **577** | Avg: **-14.7 bps** | Win: **42%** | Cum: **-8505.0 bps**
+- Money sim ($10.0 @ 50x): **-425.249 USD** | Liquidations: **43** | Open: **3**
 
 ## Results per strategy
 
@@ -12,16 +12,13 @@ Updated: 2026-12-24T15:12:26.722230+00:00
 | meanrev | 258 | 49% | -3.8 | -974.9 | -48.746 | 7 |
 | sentiment | 114 | 42% | -12.0 | -1371.1 | -68.554 | 7 |
 | sentiment_follow | 114 | 35% | -11.3 | -1286.5 | -64.328 | 7 |
-| scalp | 57 | 46% | -27.2 | -1549.9 | -77.496 | 7 |
-| breakout | 31 | 3% | -94.2 | -2921.0 | -146.050 | 13 |
+| scalp | 58 | 45% | -26.7 | -1551.4 | -77.571 | 7 |
+| breakout | 33 | 3% | -100.6 | -3321.0 | -166.050 | 15 |
 
 ## Recent trades
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| ETHUSD-Buy-1797630300000-breakout | ETHUSD | Buy | breakout | 2026-12-18T21:45 | -200.0 | -10.0000 |
-| BTCUSD-Sell-1797660000000-meanrev | BTCUSD | Sell | meanrev | 2026-12-19T06:00 | +20.5 | +1.0250 |
-| ETHUSD-Sell-1797660000000-meanrev | ETHUSD | Sell | meanrev | 2026-12-19T06:00 | +20.5 | +1.0250 |
 | BTCUSD-Buy-1797771600000-meanrev | BTCUSD | Buy | meanrev | 2026-12-20T13:00 | +20.5 | +1.0250 |
 | EURAUD-Buy-1797828300000-meanrev | EURAUD | Buy | meanrev | 2026-12-21T04:45 | -3.0 | -0.1500 |
 | USDJPY-Buy-1797855300000-meanrev | USDJPY | Buy | meanrev | 2026-12-21T12:15 | +34.3 | +1.7158 |
@@ -49,3 +46,6 @@ Updated: 2026-12-24T15:12:26.722230+00:00
 | EURCAD-Buy-1798060500000-sentiment_follow | EURCAD | Buy | sentiment_follow | 2026-12-23T21:15 | -3.0 | -0.1500 |
 | EURGBP-Sell-1798060500000-sentiment | EURGBP | Sell | sentiment | 2026-12-23T21:15 | +3.1 | +0.1569 |
 | EURGBP-Buy-1798060500000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-12-23T21:15 | -7.1 | -0.3569 |
+| BTCUSD-Buy-1798124400000-breakout | BTCUSD | Buy | breakout | 2026-12-24T15:00 | -200.0 | -10.0000 |
+| ETHUSD-Buy-1798124400000-breakout | ETHUSD | Buy | breakout | 2026-12-24T15:00 | -200.0 | -10.0000 |
+| USDJPY-Sell-1798124400000-scalp | USDJPY | Sell | scalp | 2026-12-24T15:00 | -1.5 | -0.0750 |
