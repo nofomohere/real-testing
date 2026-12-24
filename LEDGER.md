@@ -1,17 +1,17 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-24T01:35:10.754374+00:00
+Updated: 2026-12-24T07:52:46.922422+00:00
 
-- Trades: **562** | Avg: **-14.4 bps** | Win: **42%** | Cum: **-8079.5 bps**
-- Money sim ($10.0 @ 50x): **-403.974 USD** | Liquidations: **41** | Open: **12**
+- Trades: **574** | Avg: **-14.1 bps** | Win: **42%** | Cum: **-8103.5 bps**
+- Money sim ($10.0 @ 50x): **-405.174 USD** | Liquidations: **41** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
 | meanrev | 258 | 49% | -3.8 | -974.9 | -48.746 | 7 |
-| sentiment | 108 | 44% | -12.3 | -1324.5 | -66.222 | 7 |
-| sentiment_follow | 108 | 34% | -12.1 | -1309.2 | -65.460 | 7 |
+| sentiment | 114 | 42% | -12.0 | -1371.1 | -68.554 | 7 |
+| sentiment_follow | 114 | 35% | -11.3 | -1286.5 | -64.328 | 7 |
 | scalp | 57 | 46% | -27.2 | -1549.9 | -77.496 | 7 |
 | breakout | 31 | 3% | -94.2 | -2921.0 | -146.050 | 13 |
 
@@ -19,18 +19,6 @@ Updated: 2026-12-24T01:35:10.754374+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| AUDUSD-Sell-1797485400000-sentiment | AUDUSD | Sell | sentiment | 2026-12-17T05:30 | -41.0 | -2.0501 |
-| AUDUSD-Buy-1797485400000-sentiment_follow | AUDUSD | Buy | sentiment_follow | 2026-12-17T05:30 | +38.0 | +1.9001 |
-| EURCAD-Sell-1797485400000-sentiment | EURCAD | Sell | sentiment | 2026-12-17T05:30 | -102.1 | -5.1056 |
-| EURCAD-Buy-1797485400000-sentiment_follow | EURCAD | Buy | sentiment_follow | 2026-12-17T05:30 | +96.1 | +4.8056 |
-| EURGBP-Sell-1797485400000-sentiment | EURGBP | Sell | sentiment | 2026-12-17T05:30 | -31.8 | -1.5894 |
-| EURGBP-Buy-1797485400000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-12-17T05:30 | +27.8 | +1.3894 |
-| USDJPY-Buy-1797528600000-scalp | USDJPY | Buy | scalp | 2026-12-17T17:30 | -1.5 | -0.0750 |
-| BTCUSD-Sell-1797543000000-meanrev | BTCUSD | Sell | meanrev | 2026-12-17T21:30 | +20.5 | +1.0250 |
-| ETHUSD-Sell-1797543000000-meanrev | ETHUSD | Sell | meanrev | 2026-12-17T21:30 | +20.5 | +1.0250 |
-| BTCUSD-Buy-1797574500000-meanrev | BTCUSD | Buy | meanrev | 2026-12-18T06:15 | -54.5 | -2.7250 |
-| ETHUSD-Buy-1797574500000-meanrev | ETHUSD | Buy | meanrev | 2026-12-18T06:15 | -54.5 | -2.7250 |
-| AUDJPY-Sell-1797616800000-meanrev | AUDJPY | Sell | meanrev | 2026-12-18T18:00 | -2.5 | -0.1250 |
 | ETHUSD-Buy-1797630300000-breakout | ETHUSD | Buy | breakout | 2026-12-18T21:45 | -200.0 | -10.0000 |
 | BTCUSD-Sell-1797660000000-meanrev | BTCUSD | Sell | meanrev | 2026-12-19T06:00 | +20.5 | +1.0250 |
 | ETHUSD-Sell-1797660000000-meanrev | ETHUSD | Sell | meanrev | 2026-12-19T06:00 | +20.5 | +1.0250 |
@@ -49,3 +37,15 @@ Updated: 2026-12-24T01:35:10.754374+00:00
 | BTCUSD-Sell-1798041600000-scalp | BTCUSD | Sell | scalp | 2026-12-23T16:00 | +5.5 | +0.2750 |
 | ETHUSD-Sell-1798041600000-scalp | ETHUSD | Sell | scalp | 2026-12-23T16:00 | +5.5 | +0.2750 |
 | BTCUSD-Buy-1798060500000-meanrev | BTCUSD | Buy | meanrev | 2026-12-23T21:15 | +20.5 | +1.0250 |
+| EURUSD-Sell-1798060500000-sentiment | EURUSD | Sell | sentiment | 2026-12-23T21:15 | -10.5 | -0.5247 |
+| EURUSD-Buy-1798060500000-sentiment_follow | EURUSD | Buy | sentiment_follow | 2026-12-23T21:15 | +7.5 | +0.3747 |
+| USDCAD-Buy-1798060500000-sentiment | USDCAD | Buy | sentiment | 2026-12-23T21:15 | -9.2 | -0.4611 |
+| USDCAD-Sell-1798060500000-sentiment_follow | USDCAD | Sell | sentiment_follow | 2026-12-23T21:15 | +6.2 | +0.3111 |
+| AUDJPY-Sell-1798060500000-sentiment | AUDJPY | Sell | sentiment | 2026-12-23T21:15 | -2.5 | -0.1250 |
+| AUDJPY-Buy-1798060500000-sentiment_follow | AUDJPY | Buy | sentiment_follow | 2026-12-23T21:15 | -2.5 | -0.1250 |
+| AUDUSD-Sell-1798060500000-sentiment | AUDUSD | Sell | sentiment | 2026-12-23T21:15 | -24.6 | -1.2281 |
+| AUDUSD-Buy-1798060500000-sentiment_follow | AUDUSD | Buy | sentiment_follow | 2026-12-23T21:15 | +21.6 | +1.0781 |
+| EURCAD-Sell-1798060500000-sentiment | EURCAD | Sell | sentiment | 2026-12-23T21:15 | -3.0 | -0.1500 |
+| EURCAD-Buy-1798060500000-sentiment_follow | EURCAD | Buy | sentiment_follow | 2026-12-23T21:15 | -3.0 | -0.1500 |
+| EURGBP-Sell-1798060500000-sentiment | EURGBP | Sell | sentiment | 2026-12-23T21:15 | +3.1 | +0.1569 |
+| EURGBP-Buy-1798060500000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-12-23T21:15 | -7.1 | -0.3569 |
