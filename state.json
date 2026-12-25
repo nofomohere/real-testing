@@ -2,49 +2,16 @@
  "version": 3,
  "clusters_seen": {},
  "active": {
-  "EURCAD-Sell-1798159500000-sentiment": {
-   "pair": "EURCAD",
-   "fade_dir": "Sell",
-   "source": "sentiment",
-   "open_t": 1798159500000,
-   "entry_px": 1.5437,
-   "exit_t": 1798188300000,
-   "tp_bps": null,
-   "sl_bps": null,
-   "cost_bps": 3.0
-  },
-  "EURCAD-Buy-1798159500000-sentiment_follow": {
-   "pair": "EURCAD",
+  "EURAUD-Buy-1798209000000-meanrev": {
+   "pair": "EURAUD",
    "fade_dir": "Buy",
-   "source": "sentiment_follow",
-   "open_t": 1798159500000,
-   "entry_px": 1.5437,
-   "exit_t": 1798188300000,
-   "tp_bps": null,
-   "sl_bps": null,
+   "source": "meanrev",
+   "open_t": 1798209000000,
+   "entry_px": 1.6384,
+   "exit_t": 1798216200000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
    "cost_bps": 3.0
-  },
-  "EURGBP-Sell-1798159500000-sentiment": {
-   "pair": "EURGBP",
-   "fade_dir": "Sell",
-   "source": "sentiment",
-   "open_t": 1798159500000,
-   "entry_px": 0.83708,
-   "exit_t": 1798188300000,
-   "tp_bps": null,
-   "sl_bps": null,
-   "cost_bps": 2.0
-  },
-  "EURGBP-Buy-1798159500000-sentiment_follow": {
-   "pair": "EURGBP",
-   "fade_dir": "Buy",
-   "source": "sentiment_follow",
-   "open_t": 1798159500000,
-   "entry_px": 0.83708,
-   "exit_t": 1798188300000,
-   "tp_bps": null,
-   "sl_bps": null,
-   "cost_bps": 2.0
   }
  },
  "mfb_last": {
@@ -71,7 +38,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798182392148,
+ "status_last": 1798209836010,
  "last_summary": "20261225",
  "last_update_id": 0,
  "scalp_last": {
@@ -88,8 +55,8 @@
  "last_close": {
   "BTCUSD": 49341.6,
   "EURUSD": 1.06832,
-  "EURCAD": 1.53322,
-  "EURGBP": 0.83653,
+  "EURCAD": 1.5353,
+  "EURGBP": 0.83627,
   "ETHUSD": 1560.01,
   "EURJPY": 173.258,
   "AUDUSD": 0.65138,
@@ -104,10 +71,10 @@
   "meanrev|BTCUSD": 1798163238568,
   "sentiment|EURUSD": 1798102302680,
   "sentiment_follow|EURUSD": 1798102302680,
-  "sentiment|EURCAD": 1798102302680,
-  "sentiment_follow|EURCAD": 1798102302680,
-  "sentiment|EURGBP": 1798102302680,
-  "sentiment_follow|EURGBP": 1798102302680,
+  "sentiment|EURCAD": 1798213436010,
+  "sentiment_follow|EURCAD": 1798213436010,
+  "sentiment|EURGBP": 1798213436010,
+  "sentiment_follow|EURGBP": 1798213436010,
   "meanrev|ETHUSD": 1798019239335,
   "scalp|BTCUSD": 1798064197764,
   "scalp|ETHUSD": 1798163238568,
@@ -398,7 +365,8 @@
   "sentiment|EURCAD|Sell|1.5437": true,
   "sentiment_follow|EURCAD|Buy|1.5437": true,
   "sentiment|EURGBP|Sell|0.83708": true,
-  "sentiment_follow|EURGBP|Buy|0.83708": true
+  "sentiment_follow|EURGBP|Buy|0.83708": true,
+  "meanrev|EURAUD|Buy|1.6384": true
  },
- "price_last": 1798182392148
+ "price_last": 1798209836010
 }
