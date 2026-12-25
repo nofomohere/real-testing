@@ -2,45 +2,56 @@
  "version": 3,
  "clusters_seen": {},
  "active": {
-  "EURAUD-Sell-1798144200000-meanrev": {
-   "pair": "EURAUD",
+  "EURCAD-Sell-1798159500000-sentiment": {
+   "pair": "EURCAD",
    "fade_dir": "Sell",
-   "source": "meanrev",
-   "open_t": 1798144200000,
-   "entry_px": 1.65728,
-   "exit_t": 1798151400000,
-   "tp_bps": 25.0,
-   "sl_bps": 50.0,
+   "source": "sentiment",
+   "open_t": 1798159500000,
+   "entry_px": 1.5437,
+   "exit_t": 1798188300000,
+   "tp_bps": null,
+   "sl_bps": null,
    "cost_bps": 3.0
   },
-  "BTCUSD-Sell-1798144200000-meanrev": {
-   "pair": "BTCUSD",
-   "fade_dir": "Sell",
-   "source": "meanrev",
-   "open_t": 1798144200000,
-   "entry_px": 48359.6,
-   "exit_t": 1798151400000,
-   "tp_bps": 25.0,
-   "sl_bps": 50.0,
-   "cost_bps": 4.5
+  "EURCAD-Buy-1798159500000-sentiment_follow": {
+   "pair": "EURCAD",
+   "fade_dir": "Buy",
+   "source": "sentiment_follow",
+   "open_t": 1798159500000,
+   "entry_px": 1.5437,
+   "exit_t": 1798188300000,
+   "tp_bps": null,
+   "sl_bps": null,
+   "cost_bps": 3.0
   },
-  "ETHUSD-Sell-1798144200000-scalp": {
-   "pair": "ETHUSD",
+  "EURGBP-Sell-1798159500000-sentiment": {
+   "pair": "EURGBP",
    "fade_dir": "Sell",
-   "source": "scalp",
-   "open_t": 1798144200000,
-   "entry_px": 1540.66,
-   "exit_t": 1798146000000,
-   "tp_bps": 10.0,
-   "sl_bps": 25.0,
-   "cost_bps": 4.5
+   "source": "sentiment",
+   "open_t": 1798159500000,
+   "entry_px": 0.83708,
+   "exit_t": 1798188300000,
+   "tp_bps": null,
+   "sl_bps": null,
+   "cost_bps": 2.0
+  },
+  "EURGBP-Buy-1798159500000-sentiment_follow": {
+   "pair": "EURGBP",
+   "fade_dir": "Buy",
+   "source": "sentiment_follow",
+   "open_t": 1798159500000,
+   "entry_px": 0.83708,
+   "exit_t": 1798188300000,
+   "tp_bps": null,
+   "sl_bps": null,
+   "cost_bps": 2.0
   }
  },
  "mfb_last": {
   "EURUSD|Sell": 1798060597764,
-  "EURCAD|Sell": 1798060597764,
-  "EURGBP|Sell": 1798060597764,
-  "NZDUSD|Sell": 1798060597764,
+  "EURCAD|Sell": 1798159638568,
+  "EURGBP|Sell": 1798159638568,
+  "NZDUSD|Sell": 1798159638568,
   "GBPAUD|Buy": 1797486054322,
   "ETHUSD|Sell": 1794789699036,
   "USDCAD|Buy": 1798060597764,
@@ -60,8 +71,8 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798144831518,
- "last_summary": "20261221",
+ "status_last": 1798159638568,
+ "last_summary": "20261225",
  "last_update_id": 0,
  "scalp_last": {
   "BTCUSD": 1798041834015,
@@ -75,22 +86,22 @@
   "EURAUD": 1796424478555
  },
  "last_close": {
-  "BTCUSD": 48359.6,
+  "BTCUSD": 49341.6,
   "EURUSD": 1.06832,
   "EURCAD": 1.53322,
   "EURGBP": 0.83653,
-  "ETHUSD": 1540.66,
+  "ETHUSD": 1560.01,
   "EURJPY": 173.258,
   "AUDUSD": 0.65138,
   "USDJPY": 163.499,
   "AUDJPY": 105.414,
-  "EURAUD": 1.63977,
+  "EURAUD": 1.65728,
   "USDCAD": 1.43687,
   "GBPUSD": 1.27715,
   "USDCHF": 0.8601
  },
  "cooldown": {
-  "meanrev|BTCUSD": 1798079630957,
+  "meanrev|BTCUSD": 1798163238568,
   "sentiment|EURUSD": 1798102302680,
   "sentiment_follow|EURUSD": 1798102302680,
   "sentiment|EURCAD": 1798102302680,
@@ -99,7 +110,7 @@
   "sentiment_follow|EURGBP": 1798102302680,
   "meanrev|ETHUSD": 1798019239335,
   "scalp|BTCUSD": 1798064197764,
-  "scalp|ETHUSD": 1798064197764,
+  "scalp|ETHUSD": 1798163238568,
   "meanrev|EURJPY": 1798064197764,
   "meanrev|AUDUSD": 1795786114000,
   "scalp|USDJPY": 1798148431518,
@@ -110,7 +121,7 @@
   "breakout|ETHUSD": 1798148431518,
   "meanrev|AUDJPY": 1797634486141,
   "breakout|EURAUD": 1795481929436,
-  "meanrev|EURAUD": 1797859513670,
+  "meanrev|EURAUD": 1798163238568,
   "scalp|EURJPY": 1795452208805,
   "meanrev|USDJPY": 1795822223663,
   "sentiment|USDCAD": 1798102302680,
@@ -383,7 +394,11 @@
   "scalp|USDJPY|Sell|163.69": true,
   "meanrev|EURAUD|Sell|1.65728": true,
   "meanrev|BTCUSD|Sell|48359.6": true,
-  "scalp|ETHUSD|Sell|1540.66": true
+  "scalp|ETHUSD|Sell|1540.66": true,
+  "sentiment|EURCAD|Sell|1.5437": true,
+  "sentiment_follow|EURCAD|Buy|1.5437": true,
+  "sentiment|EURGBP|Sell|0.83708": true,
+  "sentiment_follow|EURGBP|Buy|0.83708": true
  },
- "price_last": 1798144831518
+ "price_last": 1798159638568
 }
