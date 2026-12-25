@@ -71,7 +71,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798159638568,
+ "status_last": 1798182392148,
  "last_summary": "20261225",
  "last_update_id": 0,
  "scalp_last": {
@@ -400,5 +400,5 @@
   "sentiment|EURGBP|Sell|0.83708": true,
   "sentiment_follow|EURGBP|Buy|0.83708": true
  },
- "price_last": 1798159638568
+ "price_last": 1798182392148
 }
