@@ -364,3 +364,21 @@
 2026-12-25 20:15 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-25 20:15 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=1 new=0 closed=1
 2026-12-25 20:15 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-26 00:01 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-26 00:02 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-26 00:03 | price NZDUSD: no fresh source (stale/offline)
+2026-12-26 00:03 | price GBPJPY: no fresh source (stale/offline)
+2026-12-26 00:03 | price AUDCAD: no fresh source (stale/offline)
+2026-12-26 00:03 | price XAUUSD: no fresh source (stale/offline)
+2026-12-26 00:03 | price GBPAUD: no fresh source (stale/offline)
+2026-12-26 00:03 | price GBPCAD: no fresh source (stale/offline)
+2026-12-26 00:03 | price EURTRY: no fresh source (stale/offline)
+2026-12-26 00:03 | price USDTRY: no fresh source (stale/offline)
+2026-12-26 00:03 | price USDZAR: no fresh source (stale/offline)
+2026-12-26 00:03 | price EURNOK: no fresh source (stale/offline)
+2026-12-26 00:03 | price USDNOK: no fresh source (stale/offline)
+2026-12-26 00:03 | price US30: no fresh source (stale/offline)
+2026-12-26 00:03 | price NAS100: no fresh source (stale/offline)
+2026-12-26 00:03 | price SPX500: no fresh source (stale/offline)
+2026-12-26 00:03 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=0 new=0 closed=0
+2026-12-26 00:03 | tg sendMessage error: HTTP Error 401: Unauthorized

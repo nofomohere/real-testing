@@ -18,7 +18,7 @@
   "BTCUSD|Sell": 1794851904673,
   "AUDCAD|Sell": 1797486054322,
   "GBPUSD|Sell": 1797486054322,
-  "GBPCAD|Sell": 1798144831518,
+  "GBPCAD|Sell": 1798243351425,
   "EURAUD|Buy": 1797405705567,
   "USDJPY|Buy": 1797811169367
  },
@@ -27,7 +27,7 @@
  "alarm_sent": false,
  "auth_alert_sent": false,
  "status_last": 1798229644474,
- "last_summary": "20261225",
+ "last_summary": "20261226",
  "last_update_id": 0,
  "scalp_last": {
   "BTCUSD": 1798041834015,
@@ -356,5 +356,5 @@
   "sentiment_follow|EURGBP|Buy|0.83708": true,
   "meanrev|EURAUD|Buy|1.6384": true
  },
- "price_last": 1798229644474
+ "price_last": 1798243351425
 }
