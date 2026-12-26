@@ -26,7 +26,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798263648407,
+ "status_last": 1798286295875,
  "last_summary": "20261226",
  "last_update_id": 0,
  "scalp_last": {
@@ -356,5 +356,5 @@
   "sentiment_follow|EURGBP|Buy|0.83708": true,
   "meanrev|EURAUD|Buy|1.6384": true
  },
- "price_last": 1798263648407
+ "price_last": 1798286295875
 }
