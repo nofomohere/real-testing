@@ -4,9 +4,9 @@
  "active": {},
  "mfb_last": {
   "EURUSD|Sell": 1798060597764,
-  "EURCAD|Sell": 1798159638568,
-  "EURGBP|Sell": 1798159638568,
-  "NZDUSD|Sell": 1798159638568,
+  "EURCAD|Sell": 1798263648407,
+  "EURGBP|Sell": 1798263648407,
+  "NZDUSD|Sell": 1798263648407,
   "GBPAUD|Buy": 1797486054322,
   "ETHUSD|Sell": 1794789699036,
   "USDCAD|Buy": 1798060597764,
@@ -26,7 +26,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798229644474,
+ "status_last": 1798263648407,
  "last_summary": "20261226",
  "last_update_id": 0,
  "scalp_last": {
@@ -356,5 +356,5 @@
   "sentiment_follow|EURGBP|Buy|0.83708": true,
   "meanrev|EURAUD|Buy|1.6384": true
  },
- "price_last": 1798243351425
+ "price_last": 1798263648407
 }
