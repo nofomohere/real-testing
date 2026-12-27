@@ -1,104 +1,3 @@
-2026-12-23 21:17 | price NAS100: no fresh source (stale/offline)
-2026-12-23 21:17 | price SPX500: no fresh source (stale/offline)
-2026-12-23 21:17 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-23 21:17 | OPEN BTCUSD-Buy-1798060500000-meanrev Buy @ 46934.4
-2026-12-23 21:17 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-23 21:17 | CLOSE EURJPY-Sell-1798041600000-meanrev reason=time pnl=-2.0bps
-2026-12-23 21:18 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-23 21:18 | CLOSE BTCUSD-Sell-1798041600000-scalp reason=tp pnl=+5.5bps
-2026-12-23 21:18 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-23 21:18 | CLOSE ETHUSD-Sell-1798041600000-scalp reason=tp pnl=+5.5bps
-2026-12-23 21:18 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-23 21:18 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=16 new=1 closed=3
-2026-12-23 21:18 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 01:32 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
-2026-12-24 01:32 | tg getMe error: HTTP Error 401: Unauthorized
-2026-12-24 01:34 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 01:34 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
-2026-12-24 01:35 | price USDJPY: no fresh source (stale/offline)
-2026-12-24 01:35 | price NZDUSD: no fresh source (stale/offline)
-2026-12-24 01:35 | price GBPJPY: no fresh source (stale/offline)
-2026-12-24 01:35 | price AUDCAD: no fresh source (stale/offline)
-2026-12-24 01:35 | price XAUUSD: no fresh source (stale/offline)
-2026-12-24 01:35 | price GBPAUD: no fresh source (stale/offline)
-2026-12-24 01:35 | price GBPCAD: no fresh source (stale/offline)
-2026-12-24 01:35 | price EURTRY: no fresh source (stale/offline)
-2026-12-24 01:35 | price USDTRY: no fresh source (stale/offline)
-2026-12-24 01:35 | price USDZAR: no fresh source (stale/offline)
-2026-12-24 01:35 | price EURNOK: no fresh source (stale/offline)
-2026-12-24 01:35 | price USDNOK: no fresh source (stale/offline)
-2026-12-24 01:35 | price US30: no fresh source (stale/offline)
-2026-12-24 01:35 | price NAS100: no fresh source (stale/offline)
-2026-12-24 01:35 | price SPX500: no fresh source (stale/offline)
-2026-12-24 01:35 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 01:35 | CLOSE BTCUSD-Buy-1798060500000-meanrev reason=tp pnl=+20.5bps
-2026-12-24 01:35 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 01:35 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=13 new=0 closed=1
-2026-12-24 01:35 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:50 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
-2026-12-24 07:50 | tg getMe error: HTTP Error 401: Unauthorized
-2026-12-24 07:51 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
-2026-12-24 07:52 | price USDJPY: no fresh source (stale/offline)
-2026-12-24 07:52 | price NZDUSD: no fresh source (stale/offline)
-2026-12-24 07:52 | price GBPJPY: no fresh source (stale/offline)
-2026-12-24 07:52 | price AUDCAD: no fresh source (stale/offline)
-2026-12-24 07:52 | price XAUUSD: no fresh source (stale/offline)
-2026-12-24 07:52 | price GBPAUD: no fresh source (stale/offline)
-2026-12-24 07:52 | price GBPCAD: no fresh source (stale/offline)
-2026-12-24 07:52 | price EURTRY: no fresh source (stale/offline)
-2026-12-24 07:52 | price USDTRY: no fresh source (stale/offline)
-2026-12-24 07:52 | price USDZAR: no fresh source (stale/offline)
-2026-12-24 07:52 | price EURNOK: no fresh source (stale/offline)
-2026-12-24 07:52 | price USDNOK: no fresh source (stale/offline)
-2026-12-24 07:52 | price US30: no fresh source (stale/offline)
-2026-12-24 07:52 | price NAS100: no fresh source (stale/offline)
-2026-12-24 07:52 | price SPX500: no fresh source (stale/offline)
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE EURUSD-Sell-1798060500000-sentiment reason=time pnl=-10.5bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE EURUSD-Buy-1798060500000-sentiment_follow reason=time pnl=+7.5bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE USDCAD-Buy-1798060500000-sentiment reason=time pnl=-9.2bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE USDCAD-Sell-1798060500000-sentiment_follow reason=time pnl=+6.2bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE AUDJPY-Sell-1798060500000-sentiment reason=time pnl=-2.5bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE AUDJPY-Buy-1798060500000-sentiment_follow reason=time pnl=-2.5bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE AUDUSD-Sell-1798060500000-sentiment reason=time pnl=-24.6bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE AUDUSD-Buy-1798060500000-sentiment_follow reason=time pnl=+21.6bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE EURCAD-Sell-1798060500000-sentiment reason=time pnl=-3.0bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE EURCAD-Buy-1798060500000-sentiment_follow reason=time pnl=-3.0bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE EURGBP-Sell-1798060500000-sentiment reason=time pnl=+3.1bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | CLOSE EURGBP-Buy-1798060500000-sentiment_follow reason=time pnl=-7.1bps
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 07:52 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=12 new=0 closed=12
-2026-12-24 07:52 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 15:09 | FX quote check: EURUSD breaks 3 cross-rate triangles -> banished (bad venue quote)
-2026-12-24 15:09 | price EURUSD: no fresh source (stale/offline)
-2026-12-24 15:09 | tg getMe error: HTTP Error 401: Unauthorized
-2026-12-24 15:11 | tg sendMessage error: HTTP Error 401: Unauthorized
-2026-12-24 15:12 | FX quote check: EURUSD breaks 2 cross-rate triangles -> banished (bad venue quote)
-2026-12-24 15:12 | price EURUSD: no fresh source (stale/offline)
-2026-12-24 15:12 | price NZDUSD: no fresh source (stale/offline)
-2026-12-24 15:12 | price GBPJPY: no fresh source (stale/offline)
-2026-12-24 15:12 | price AUDCAD: no fresh source (stale/offline)
-2026-12-24 15:12 | price XAUUSD: no fresh source (stale/offline)
-2026-12-24 15:12 | price GBPAUD: no fresh source (stale/offline)
-2026-12-24 15:12 | price GBPCAD: no fresh source (stale/offline)
-2026-12-24 15:12 | price EURTRY: no fresh source (stale/offline)
-2026-12-24 15:12 | price USDTRY: no fresh source (stale/offline)
-2026-12-24 15:12 | price USDZAR: no fresh source (stale/offline)
-2026-12-24 15:12 | price EURNOK: no fresh source (stale/offline)
-2026-12-24 15:12 | price USDNOK: no fresh source (stale/offline)
-2026-12-24 15:12 | price US30: no fresh source (stale/offline)
 2026-12-24 15:12 | price NAS100: no fresh source (stale/offline)
 2026-12-24 15:12 | price SPX500: no fresh source (stale/offline)
 2026-12-24 15:12 | tg sendMessage error: HTTP Error 401: Unauthorized
@@ -381,3 +280,22 @@
 2026-12-27 00:37 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-27 00:37 | run: mfb=117 cookie=set tz=39p opens=0 closes=0 active_before=0 new=0 closed=0
 2026-12-27 00:37 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-27 06:29 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-27 06:31 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-27 06:32 | price NZDUSD: no fresh source (stale/offline)
+2026-12-27 06:32 | price GBPJPY: no fresh source (stale/offline)
+2026-12-27 06:32 | price AUDCAD: no fresh source (stale/offline)
+2026-12-27 06:32 | price XAUUSD: no fresh source (stale/offline)
+2026-12-27 06:32 | price GBPAUD: no fresh source (stale/offline)
+2026-12-27 06:32 | price GBPCAD: no fresh source (stale/offline)
+2026-12-27 06:32 | price EURTRY: no fresh source (stale/offline)
+2026-12-27 06:32 | price USDTRY: no fresh source (stale/offline)
+2026-12-27 06:32 | price USDZAR: no fresh source (stale/offline)
+2026-12-27 06:32 | price EURNOK: no fresh source (stale/offline)
+2026-12-27 06:32 | price USDNOK: no fresh source (stale/offline)
+2026-12-27 06:32 | price US30: no fresh source (stale/offline)
+2026-12-27 06:32 | price NAS100: no fresh source (stale/offline)
+2026-12-27 06:32 | price SPX500: no fresh source (stale/offline)
+2026-12-27 06:32 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-27 06:32 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=0 new=0 closed=0
+2026-12-27 06:32 | tg sendMessage error: HTTP Error 401: Unauthorized
