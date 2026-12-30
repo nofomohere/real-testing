@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-30T14:48:03.089408+00:00
+Updated: 2026-12-30T20:59:07.820287+00:00
 
-- Trades: **602** | Avg: **-14.2 bps** | Win: **41%** | Cum: **-8559.4 bps**
-- Money sim ($10.0 @ 50x): **-427.971 USD** | Liquidations: **43** | Open: **2**
+- Trades: **604** | Avg: **-14.3 bps** | Win: **41%** | Cum: **-8616.4 bps**
+- Money sim ($10.0 @ 50x): **-430.821 USD** | Liquidations: **43** | Open: **0**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 266 | 48% | -3.8 | -1000.9 | -50.043 | 7 |
+| meanrev | 268 | 48% | -3.9 | -1057.9 | -52.893 | 7 |
 | sentiment | 122 | 43% | -11.2 | -1365.3 | -68.266 | 7 |
 | sentiment_follow | 122 | 33% | -10.9 | -1326.3 | -66.315 | 7 |
 | scalp | 59 | 46% | -26.2 | -1545.9 | -77.296 | 7 |
@@ -19,8 +19,6 @@ Updated: 2026-12-30T14:48:03.089408+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| EURGBP-Sell-1798060500000-sentiment | EURGBP | Sell | sentiment | 2026-12-23T21:15 | +3.1 | +0.1569 |
-| EURGBP-Buy-1798060500000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-12-23T21:15 | -7.1 | -0.3569 |
 | BTCUSD-Buy-1798124400000-breakout | BTCUSD | Buy | breakout | 2026-12-24T15:00 | -200.0 | -10.0000 |
 | ETHUSD-Buy-1798124400000-breakout | ETHUSD | Buy | breakout | 2026-12-24T15:00 | -200.0 | -10.0000 |
 | USDJPY-Sell-1798124400000-scalp | USDJPY | Sell | scalp | 2026-12-24T15:00 | -1.5 | -0.0750 |
@@ -49,3 +47,5 @@ Updated: 2026-12-30T14:48:03.089408+00:00
 | AUDJPY-Sell-1798570800000-meanrev | AUDJPY | Sell | meanrev | 2026-12-29T19:00 | -2.5 | -0.1250 |
 | BTCUSD-Buy-1798589700000-meanrev | BTCUSD | Buy | meanrev | 2026-12-30T00:15 | +20.5 | +1.0250 |
 | ETHUSD-Buy-1798589700000-meanrev | ETHUSD | Buy | meanrev | 2026-12-30T00:15 | +20.5 | +1.0250 |
+| AUDJPY-Buy-1798641900000-meanrev | AUDJPY | Buy | meanrev | 2026-12-30T14:45 | -2.5 | -0.1250 |
+| BTCUSD-Sell-1798641900000-meanrev | BTCUSD | Sell | meanrev | 2026-12-30T14:45 | -54.5 | -2.7250 |
