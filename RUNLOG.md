@@ -335,3 +335,34 @@
 2026-12-29 19:00 | tg sendMessage error: HTTP Error 401: Unauthorized
 2026-12-29 19:00 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=2 new=2 closed=0
 2026-12-29 19:00 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:16 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-30 00:16 | tg getMe error: HTTP Error 401: Unauthorized
+2026-12-30 00:17 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:18 | FX quote check: USDJPY breaks 2 cross-rate triangles -> banished (bad venue quote)
+2026-12-30 00:18 | price USDJPY: no fresh source (stale/offline)
+2026-12-30 00:18 | price NZDUSD: no fresh source (stale/offline)
+2026-12-30 00:18 | price GBPJPY: no fresh source (stale/offline)
+2026-12-30 00:18 | price AUDCAD: no fresh source (stale/offline)
+2026-12-30 00:18 | price XAUUSD: no fresh source (stale/offline)
+2026-12-30 00:18 | price GBPAUD: no fresh source (stale/offline)
+2026-12-30 00:18 | price GBPCAD: no fresh source (stale/offline)
+2026-12-30 00:18 | price EURTRY: no fresh source (stale/offline)
+2026-12-30 00:18 | price USDTRY: no fresh source (stale/offline)
+2026-12-30 00:18 | price USDZAR: no fresh source (stale/offline)
+2026-12-30 00:18 | price EURNOK: no fresh source (stale/offline)
+2026-12-30 00:18 | price USDNOK: no fresh source (stale/offline)
+2026-12-30 00:18 | price US30: no fresh source (stale/offline)
+2026-12-30 00:18 | price NAS100: no fresh source (stale/offline)
+2026-12-30 00:18 | price SPX500: no fresh source (stale/offline)
+2026-12-30 00:18 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:18 | OPEN BTCUSD-Buy-1798589700000-meanrev Buy @ 47975.3
+2026-12-30 00:18 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:18 | OPEN ETHUSD-Buy-1798589700000-meanrev Buy @ 1536.0
+2026-12-30 00:18 | CLOSE USDJPY-Sell-1798570800000-meanrev no_data fallback pnl=-1.4bps
+2026-12-30 00:18 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:18 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:18 | CLOSE AUDJPY-Sell-1798570800000-meanrev reason=time pnl=-2.5bps
+2026-12-30 00:18 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:18 | tg sendMessage error: HTTP Error 401: Unauthorized
+2026-12-30 00:18 | run: mfb=0 cookie=set tz=39p opens=0 closes=0 active_before=4 new=2 closed=2
+2026-12-30 00:18 | tg sendMessage error: HTTP Error 401: Unauthorized

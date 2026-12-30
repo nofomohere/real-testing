@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-29T19:00:13.580994+00:00
+Updated: 2026-12-30T00:18:27.151690+00:00
 
-- Trades: **598** | Avg: **-14.4 bps** | Win: **41%** | Cum: **-8596.5 bps**
-- Money sim ($10.0 @ 50x): **-429.824 USD** | Liquidations: **43** | Open: **2**
+- Trades: **600** | Avg: **-14.3 bps** | Win: **41%** | Cum: **-8600.4 bps**
+- Money sim ($10.0 @ 50x): **-430.021 USD** | Liquidations: **43** | Open: **2**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 262 | 48% | -4.0 | -1037.9 | -51.896 | 7 |
+| meanrev | 264 | 48% | -3.9 | -1041.9 | -52.093 | 7 |
 | sentiment | 122 | 43% | -11.2 | -1365.3 | -68.266 | 7 |
 | sentiment_follow | 122 | 33% | -10.9 | -1326.3 | -66.315 | 7 |
 | scalp | 59 | 46% | -26.2 | -1545.9 | -77.296 | 7 |
@@ -19,8 +19,6 @@ Updated: 2026-12-29T19:00:13.580994+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| AUDUSD-Sell-1798060500000-sentiment | AUDUSD | Sell | sentiment | 2026-12-23T21:15 | -24.6 | -1.2281 |
-| AUDUSD-Buy-1798060500000-sentiment_follow | AUDUSD | Buy | sentiment_follow | 2026-12-23T21:15 | +21.6 | +1.0781 |
 | EURCAD-Sell-1798060500000-sentiment | EURCAD | Sell | sentiment | 2026-12-23T21:15 | -3.0 | -0.1500 |
 | EURCAD-Buy-1798060500000-sentiment_follow | EURCAD | Buy | sentiment_follow | 2026-12-23T21:15 | -3.0 | -0.1500 |
 | EURGBP-Sell-1798060500000-sentiment | EURGBP | Sell | sentiment | 2026-12-23T21:15 | +3.1 | +0.1569 |
@@ -49,3 +47,5 @@ Updated: 2026-12-29T19:00:13.580994+00:00
 | EURCAD-Buy-1798490700000-sentiment_follow | EURCAD | Buy | sentiment_follow | 2026-12-28T20:45 | -3.0 | -0.1500 |
 | EURGBP-Sell-1798490700000-sentiment | EURGBP | Sell | sentiment | 2026-12-28T20:45 | +9.5 | +0.4746 |
 | EURGBP-Buy-1798490700000-sentiment_follow | EURGBP | Buy | sentiment_follow | 2026-12-28T20:45 | -13.5 | -0.6746 |
+| USDJPY-Sell-1798570800000-meanrev | USDJPY | Sell | meanrev | 2026-12-29T19:00 | -1.4 | -0.0719 |
+| AUDJPY-Sell-1798570800000-meanrev | AUDJPY | Sell | meanrev | 2026-12-29T19:00 | -2.5 | -0.1250 |
