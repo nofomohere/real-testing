@@ -1,15 +1,15 @@
 # Fade Bot — paper ledger
 
-Updated: 2026-12-31T01:33:43.537564+00:00
+Updated: 2026-12-31T08:34:42.341416+00:00
 
-- Trades: **604** | Avg: **-14.3 bps** | Win: **41%** | Cum: **-8616.4 bps**
-- Money sim ($10.0 @ 50x): **-430.821 USD** | Liquidations: **43** | Open: **1**
+- Trades: **605** | Avg: **-14.2 bps** | Win: **41%** | Cum: **-8618.4 bps**
+- Money sim ($10.0 @ 50x): **-430.921 USD** | Liquidations: **43** | Open: **2**
 
 ## Results per strategy
 
 | Strategy | Trades | Win% | Avg bps | Cum bps | Cum USD | Liqs |
 |---|---|---|---|---|---|---|
-| meanrev | 268 | 48% | -3.9 | -1057.9 | -52.893 | 7 |
+| meanrev | 269 | 48% | -3.9 | -1059.9 | -52.993 | 7 |
 | sentiment | 122 | 43% | -11.2 | -1365.3 | -68.266 | 7 |
 | sentiment_follow | 122 | 33% | -10.9 | -1326.3 | -66.315 | 7 |
 | scalp | 59 | 46% | -26.2 | -1545.9 | -77.296 | 7 |
@@ -19,7 +19,6 @@ Updated: 2026-12-31T01:33:43.537564+00:00
 
 | Trade | Pair | Dir | Strategy | Open (UTC) | PnL bps | PnL USD |
 |---|---|---|---|---|---|---|
-| BTCUSD-Buy-1798124400000-breakout | BTCUSD | Buy | breakout | 2026-12-24T15:00 | -200.0 | -10.0000 |
 | ETHUSD-Buy-1798124400000-breakout | ETHUSD | Buy | breakout | 2026-12-24T15:00 | -200.0 | -10.0000 |
 | USDJPY-Sell-1798124400000-scalp | USDJPY | Sell | scalp | 2026-12-24T15:00 | -1.5 | -0.0750 |
 | EURAUD-Sell-1798144200000-meanrev | EURAUD | Sell | meanrev | 2026-12-24T20:30 | -3.0 | -0.1500 |
@@ -49,3 +48,4 @@ Updated: 2026-12-31T01:33:43.537564+00:00
 | ETHUSD-Buy-1798589700000-meanrev | ETHUSD | Buy | meanrev | 2026-12-30T00:15 | +20.5 | +1.0250 |
 | AUDJPY-Buy-1798641900000-meanrev | AUDJPY | Buy | meanrev | 2026-12-30T14:45 | -2.5 | -0.1250 |
 | BTCUSD-Sell-1798641900000-meanrev | BTCUSD | Sell | meanrev | 2026-12-30T14:45 | -54.5 | -2.7250 |
+| EURJPY-Buy-1798680600000-meanrev | EURJPY | Buy | meanrev | 2026-12-31T01:30 | -2.0 | -0.1000 |
