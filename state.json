@@ -1,19 +1,7 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {
-  "EURCAD-Buy-1798798500000-meanrev": {
-   "pair": "EURCAD",
-   "fade_dir": "Buy",
-   "source": "meanrev",
-   "open_t": 1798798500000,
-   "entry_px": 1.5229,
-   "exit_t": 1798805700000,
-   "tp_bps": 25.0,
-   "sl_bps": 50.0,
-   "cost_bps": 3.0
-  }
- },
+ "active": {},
  "mfb_last": {
   "EURUSD|Sell": 1798490925547,
   "EURCAD|Sell": 1798490925547,
@@ -38,7 +26,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798799317501,
+ "status_last": 1798828070881,
  "last_summary": "20261230",
  "last_update_id": 0,
  "scalp_last": {
@@ -55,7 +43,7 @@
  "last_close": {
   "BTCUSD": 49294.8,
   "EURUSD": 1.068,
-  "EURCAD": 1.5312,
+  "EURCAD": 1.5229,
   "EURGBP": 0.83504,
   "ETHUSD": 1591.64,
   "EURJPY": 171.677,
@@ -93,7 +81,7 @@
   "meanrev|USDJPY": 1798759080262,
   "sentiment|USDCAD": 1798546915535,
   "sentiment_follow|USDCAD": 1798546915535,
-  "meanrev|EURCAD": 1798759080262,
+  "meanrev|EURCAD": 1798831670881,
   "meanrev|GBPUSD": 1797008138737,
   "scalp|EURCAD": 1794373550928,
   "sentiment|AUDUSD": 1798102302680,
@@ -395,5 +383,5 @@
   "meanrev|ETHUSD|Buy|1603.9": true,
   "meanrev|EURCAD|Buy|1.5229": true
  },
- "price_last": 1798799317501
+ "price_last": 1798828070881
 }
