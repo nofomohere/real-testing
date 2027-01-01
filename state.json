@@ -1,7 +1,19 @@
 {
  "version": 3,
  "clusters_seen": {},
- "active": {},
+ "active": {
+  "EURCAD-Buy-1798798500000-meanrev": {
+   "pair": "EURCAD",
+   "fade_dir": "Buy",
+   "source": "meanrev",
+   "open_t": 1798798500000,
+   "entry_px": 1.5229,
+   "exit_t": 1798805700000,
+   "tp_bps": 25.0,
+   "sl_bps": 50.0,
+   "cost_bps": 3.0
+  }
+ },
  "mfb_last": {
   "EURUSD|Sell": 1798490925547,
   "EURCAD|Sell": 1798490925547,
@@ -26,7 +38,7 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798772022023,
+ "status_last": 1798799317501,
  "last_summary": "20261230",
  "last_update_id": 0,
  "scalp_last": {
@@ -380,7 +392,8 @@
   "meanrev|USDJPY|Sell|163.687": true,
   "meanrev|EURCAD|Sell|1.54088": true,
   "meanrev|BTCUSD|Buy|49552.7": true,
-  "meanrev|ETHUSD|Buy|1603.9": true
+  "meanrev|ETHUSD|Buy|1603.9": true,
+  "meanrev|EURCAD|Buy|1.5229": true
  },
- "price_last": 1798772022023
+ "price_last": 1798799317501
 }

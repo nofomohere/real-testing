@@ -1,9 +1,9 @@
 # Fade Bot — paper ledger
 
-Updated: 2027-01-01T02:54:50.091513+00:00
+Updated: 2027-01-01T10:29:53.031104+00:00
 
 - Trades: **611** | Avg: **-14.1 bps** | Win: **41%** | Cum: **-8590.9 bps**
-- Money sim ($10.0 @ 50x): **-429.546 USD** | Liquidations: **43** | Open: **0**
+- Money sim ($10.0 @ 50x): **-429.546 USD** | Liquidations: **43** | Open: **1**
 
 ## Results per strategy
 
