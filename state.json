@@ -26,8 +26,8 @@
  "tg_hello_sent": true,
  "alarm_sent": false,
  "auth_alert_sent": false,
- "status_last": 1798828070881,
- "last_summary": "20261230",
+ "status_last": 1798848020315,
+ "last_summary": "20270102",
  "last_update_id": 0,
  "scalp_last": {
   "BTCUSD": 1798041834015,
@@ -383,5 +383,5 @@
   "meanrev|ETHUSD|Buy|1603.9": true,
   "meanrev|EURCAD|Buy|1.5229": true
  },
- "price_last": 1798828070881
+ "price_last": 1798848020315
 }
